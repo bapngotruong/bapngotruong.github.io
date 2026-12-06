@@ -20,7 +20,7 @@
       <li>${a('/#about', 'Về')}</li>
       ${dd('Hành trình', a('/#projects', 'Dự án gần đây') + a('/#journey-badminton', 'Cầu Lông') + a('/#journey-running', 'Chạy Bộ') + a('/#journey-ironman', 'Ironman') + a('/#journey-psychology', 'Phân Tích Tâm Lý') + a('/#journey-music', 'Âm Nhạc'))}
       ${dd('Dịch vụ', a('/thiet-ke/', 'Thiết Kế Theo Yêu Cầu') + a('/tu-van/', 'Tư Vấn Tình Cảm') + a('/ao-dau/', 'Áo Đấu') + a('/livestream-dich-vu/', 'Quay &amp; Livestream') + a('/font/', 'Bộ Font Độc Quyền') + a('/am-nhac/', 'Dịch Vụ Âm Nhạc'))}
-      ${dd('Liên hệ', ext('https://web.facebook.com/truong.bapngo.2k6', 'Facebook') + ext('https://zalo.me/0337439799', 'Zalo') + ext('https://www.tiktok.com/@nvtruong2406', 'TikTok cá nhân') + ext('https://www.tiktok.com/@ngotruong2406', 'TikTok cầu lông') + '<a href="mailto:truonglofi006@gmail.com">Gmail</a>')}
+      ${dd('Liên hệ', ext('https://web.facebook.com/truong.bapngo.2k6', 'Facebook') + ext('https://zalo.me/0337439799', 'Zalo') + ext('https://www.tiktok.com/@nvtruong2406', 'TikTok') + '<a href="mailto:truonglofi006@gmail.com">Gmail</a>')}
       <li><a href="/tai-khoan/" id="navAuth"${cur('/tai-khoan/')}>Đăng nhập</a></li>
     </ul></nav><a href="${ctaHref}" class="btn-start">${ctaText}</a></div></header>`;
 
@@ -71,8 +71,8 @@
   document.addEventListener('DOMContentLoaded', () => {
     const f = document.getElementById('site-footer');
     if (!f) return;
-    f.outerHTML = `<footer><p class="footer-quote">Ngô Văn Trường<br>Thiết kế đồ họa · Âm nhạc · Thể thao</p>
-      <div class="footer-contact">${['https://web.facebook.com/truong.bapngo.2k6|Facebook', 'https://zalo.me/0337439799|Zalo', 'https://www.tiktok.com/@nvtruong2406|TikTok cá nhân', 'https://www.tiktok.com/@ngotruong2406|TikTok cầu lông'].map(s => { const [h, t] = s.split('|'); return `<a class="social-btn" href="${h}" target="_blank" rel="noopener noreferrer">${t}</a>`; }).join('')}<a class="social-btn" href="mailto:truonglofi006@gmail.com">Gmail</a></div>
+    f.outerHTML = `<footer><p class="footer-quote">"Sự tự tin dám thể hiện bản thân không phải là khao khát sự chú ý, mà là quyền được cất lên tiếng nói của riêng mình."<br>— Ngô Văn Trường —</p>
+      <div class="footer-contact">${['https://web.facebook.com/truong.bapngo.2k6|Facebook', 'https://zalo.me/0337439799|Zalo', 'https://www.tiktok.com/@nvtruong2406|TikTok'].map(s => { const [h, t] = s.split('|'); return `<a class="social-btn" href="${h}" target="_blank" rel="noopener noreferrer">${t}</a>`; }).join('')}<a class="social-btn" href="mailto:truonglofi006@gmail.com">Gmail</a></div>
       ${f.dataset.note ? `<p class="disclaimer">${f.dataset.note}</p>` : ''}</footer>`;
   });
 })();
