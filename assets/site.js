@@ -71,7 +71,7 @@
   document.addEventListener('DOMContentLoaded', () => {
     const f = document.getElementById('site-footer');
     if (!f) return;
-    f.outerHTML = `<footer><p class="footer-quote">"Sự tự tin dám thể hiện bản thân không phải là khao khát sự chú ý, mà là quyền được cất lên tiếng nói của riêng mình."<br>— Ngô Văn Trường —</p>
+    f.outerHTML = `<footer><p class="footer-quote">Ngô Văn Trường<br>Thiết kế đồ họa · Âm nhạc · Thể thao</p>
       <div class="footer-contact">${['https://web.facebook.com/truong.bapngo.2k6|Facebook', 'https://zalo.me/0337439799|Zalo', 'https://www.tiktok.com/@ngotruong2406|TikTok'].map(s => { const [h, t] = s.split('|'); return `<a class="social-btn" href="${h}" target="_blank" rel="noopener noreferrer">${t}</a>`; }).join('')}<a class="social-btn" href="mailto:truonglofi006@gmail.com">Gmail</a></div>
       ${f.dataset.note ? `<p class="disclaimer">${f.dataset.note}</p>` : ''}</footer>`;
   });
