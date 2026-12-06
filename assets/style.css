@@ -1,5 +1,4 @@
 /* BNT shared styles: tokens, header, footer, hiệu ứng, trang tài khoản */
-@font-face{font-family:'BNTFONT';src:url('../BNTFONT-Regular.otf') format('opentype'),url('../BNTFONT-Regular.ttf') format('truetype');font-display:swap}
 :root{--brand-red:#e02120;--brand-black:#191c1e;--text-grey:#5f5f5f;--light-grey:#f4f6f7;--pure-white:#fff;--border-color:#e5e7eb;--accent:var(--brand-red);--radius:16px;--shadow:0 10px 30px rgba(0,0,0,.08);--header-h:110px}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:var(--header-h)}
@@ -31,8 +30,8 @@ nav a:hover,.dropbtn:hover{color:var(--brand-black)}
 .dropdown-content a{color:var(--brand-black);padding:14px 20px;display:block;font-size:14.5px;text-align:center;transition:background-color .3s,color .3s}
 .dropdown-content a:hover{background:var(--light-grey);color:var(--accent)}
 .dropdown-content.show{display:block}
-@media (hover:hover) and (min-width:1025px){.dropdown:hover .dropdown-content,.dropdown:focus-within .dropdown-content{display:block}}
-@media (max-width:1024px){
+@media (hover:hover) and (min-width:1281px){.dropdown:hover .dropdown-content,.dropdown:focus-within .dropdown-content{display:block}}
+@media (max-width:1280px){
  :root{--header-h:90px}
  header{padding:12px 5%}.logo img{height:50px}.menu-toggle{display:flex}
  .nav-container{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:20px;background:#fff;padding:20px 5% 30px;box-shadow:0 10px 20px rgba(0,0,0,.08);max-height:calc(100vh - 80px);overflow-y:auto}
@@ -87,7 +86,7 @@ footer .disclaimer{font-size:.9rem;color:var(--text-grey);max-width:700px;margin
 .dash-head h1{font-size:2rem}
 .btn-out{background:none;border:2px solid var(--brand-black);padding:8px 22px;border-radius:30px;font:inherit;font-weight:600;cursor:pointer}
 .btn-out:hover{background:var(--brand-black);color:#fff}
-.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr))}
 .card h2{font-size:1.15rem;margin-bottom:10px}
 .row{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-top:1px dashed #ddd;font-size:.92rem}
 .row small{display:block;color:var(--text-grey)}
@@ -95,3 +94,8 @@ footer .disclaimer{font-size:.9rem;color:var(--text-grey);max-width:700px;margin
 .tag{font-size:.75rem;font-weight:700;padding:3px 10px;border-radius:20px;background:var(--light-grey);white-space:nowrap;height:fit-content}
 .tag.paid,.tag.done{background:#dcfce7;color:#15803d}.tag.cancelled{background:#fee2e2;color:#b91c1c}
 .dl{color:var(--brand-red);font-weight:700}
+/* Responsive layout, missing-media placeholders and accessible controls */
+header{gap:clamp(16px,2vw,32px);padding:16px 5%;min-height:var(--header-h)}header .logo{flex:0 1 auto;min-width:0}header .logo img{width:clamp(180px,19vw,280px);max-width:100%;height:auto;max-height:70px;object-fit:contain}header .nav-container{gap:clamp(16px,2vw,30px)}header nav ul{gap:clamp(12px,1.6vw,24px)}header nav a,header .dropbtn{white-space:nowrap}header .dropdown-content{min-width:230px;top:100%;margin-top:12px}header .dropdown-content a{white-space:normal;text-align:left;line-height:1.45}header .dropdown::after{bottom:-14px;height:14px}header #navAuth{white-space:nowrap}header .btn-start{padding:11px 20px}.asset-placeholder{min-height:180px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:10px;padding:28px 20px;background:linear-gradient(135deg,var(--light-grey),#fff);color:var(--brand-black);border:1px solid var(--border-color);border-radius:16px}.asset-placeholder-mark{font-size:clamp(2rem,5vw,3.2rem);font-weight:800;letter-spacing:-.05em;color:var(--accent)}.asset-placeholder p{font-weight:700;color:var(--brand-black)!important;margin:0!important}.asset-placeholder small{color:var(--text-grey);font-size:.85rem}.ls-video .asset-placeholder{width:100%;height:100%}.feature-image .asset-placeholder{min-height:250px;height:100%}img{max-width:100%}button,input,select,textarea{max-width:100%}.btn-start,.btn-outline{white-space:normal;text-align:center}
+@media(max-width:1280px){header{padding:12px 5%;min-height:var(--header-h)}header .logo img{width:clamp(170px,35vw,260px);max-height:55px}header .nav-container{gap:20px;max-height:calc(100dvh - var(--header-h));overscroll-behavior:contain}header nav ul{gap:0}header .dropdown-content{min-width:0;margin-top:0}header .dropdown::after{display:none}header nav a,header .dropbtn{white-space:normal;min-height:44px}header .menu-toggle{flex-shrink:0}}
+@media(max-width:600px){:root{--header-h:76px}.account{padding:28px 4% 45px}.card{padding:18px}.row{flex-wrap:wrap;overflow-wrap:anywhere}.footer-contact{gap:8px}.social-btn{min-height:40px}.modal-content{max-height:calc(100dvh - 32px);overflow:auto}input,select,textarea{font-size:16px!important}.asset-placeholder{min-height:150px}.btn-start,.btn-outline{max-width:100%}}
+@media(prefers-reduced-motion:reduce){.reveal,.reveal-left{opacity:1!important;transform:none!important;will-change:auto!important}}

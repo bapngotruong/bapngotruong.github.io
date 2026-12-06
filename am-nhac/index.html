@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<link rel="canonical" href="https://bapngotruong.github.io/am-nhac/">
+<script>if(location.pathname.endsWith('/index.html'))history.replaceState(history.state,'',location.pathname.slice(0,-10)+location.search+location.hash);</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Âm nhạc &amp; Sáng tạo | Oeng — Ngô Văn Trường</title>
+<meta name="description" content="Khám phá hành trình sáng tác của Oeng, dự án Thanh Dương và các hướng hợp tác sáng tạo âm nhạc, phối khí, lyric video.">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=20261206-clean5">
+<style>
+body.music-page{--music-ink:#302b4e;--music-muted:#534d70;--music-purple:#554780;--music-lavender:#a2a5ef;--music-border:#d9d4ec;--accent:#554780;--brand-red:#554780;--brand-black:#302b4e;--text-grey:#534d70;--light-grey:#f5f2ff;color:var(--music-ink);background:#faf8ff}
+.music-page header{background:#fbfafff5}.music-page footer{background:#f0eaf9;border-color:#e5dcef}
+.music-page main{overflow:hidden}.music-shell{padding:0 8%}.music-wrap{max-width:1200px;margin:auto;padding:88px 0}
+.music-kicker{font-size:.75rem;font-weight:700;letter-spacing:.17em;text-transform:uppercase;color:var(--music-purple);margin-bottom:16px}
+.music-hero-shell{position:relative;background:linear-gradient(180deg,#a0a4ed 0%,#c9cfee 43%,#edf3ed 76%,#f7c8d8 100%);isolation:isolate}
+.music-hero-shell:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 18% 55%,#ffffff80,transparent 65%)}
+.music-hero{min-height:650px;display:grid;grid-template-columns:1fr 1.05fr;gap:60px;align-items:center}
+.music-hero h1{font-size:clamp(2.8rem,5.3vw,5rem);line-height:1.08;letter-spacing:-.055em;margin:0 0 24px}.music-hero h1 span{display:block;color:#4c3c7c}
+.music-lead{font-size:1.1rem;line-height:1.8;color:var(--music-muted);max-width:570px}
+.music-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:26px}.music-page .btn-start{background:#4f427c;color:#fff}.music-page .btn-start:hover{background:#382c62}.music-page .btn-outline{border-color:#51437f;color:#3e3465;background:#ffffff38}.music-page .btn-outline:hover{background:#51437f;color:#fff}
+.music-art{position:relative;display:grid;place-items:center;text-align:center;min-width:0;gap:15px;padding:32px 0}.music-art img{width:100%;height:auto;max-height:480px;object-fit:contain;filter:drop-shadow(0 12px 24px #8272b329)}.music-art .art-caption{font-size:.73rem;font-weight:700;letter-spacing:.2em;color:#514373}
+.music-art .sparkle{position:absolute;color:#fff;font-size:clamp(16px,2.6vw,32px);text-shadow:0 0 16px #fff;animation:shimmer 4s ease-in-out infinite;pointer-events:none}.sparkle.s1{top:9%;left:8%}.sparkle.s2{right:5%;top:23%;animation-delay:1.4s}.sparkle.s3{bottom:17%;left:18%;animation-delay:2s}@keyframes shimmer{0%,100%{opacity:.5;transform:scale(.9)}50%{opacity:1;transform:scale(1.13)}}
+.music-section h2{font-size:clamp(2rem,4vw,3.4rem);line-height:1.15;letter-spacing:-.04em;margin-bottom:18px}.music-sub{color:var(--music-muted);max-width:750px;margin-bottom:30px;line-height:1.8}
+.music-bg{background:linear-gradient(135deg,#f5f1ff,#f9eef4)}.music-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.music-grid article{padding:28px;background:#ffffffb8;border:1px solid #fff;border-radius:20px;box-shadow:0 12px 35px #5750800b}.music-grid article:nth-child(2){background:#e9eff9}.music-grid article:nth-child(3){background:#fbeaf2}.music-grid .num{display:block;font-size:.77rem;font-weight:700;letter-spacing:.08em;color:var(--music-purple);margin:0 0 30px}.music-grid h3{font-size:1.22rem;line-height:1.4;margin-bottom:12px}.music-grid p,.music-timeline p{color:var(--music-muted);line-height:1.8}.music-note{font-size:.87rem;color:var(--music-muted);margin-top:20px}
+.music-project-shell{background:linear-gradient(180deg,#faf8ff,#eff3fb 65%,#f9f3f8)}.music-project{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px;align-items:start}.music-project h2{font-size:clamp(2.5rem,5vw,4.4rem)}.music-project .music-sub{margin-bottom:20px}.project-cover{display:block;width:100%;max-width:390px;height:auto;border-radius:18px;margin:25px 0 0;box-shadow:0 16px 42px #6a5f9021}.music-meta{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}.music-meta span{background:#f0ebfd;border:1px solid var(--music-border);padding:6px 12px;border-radius:20px;font-size:.8rem;font-weight:600;color:#51437c}
+.music-listen{margin:0 0 35px;padding:18px;border:1px solid #fff;border-radius:22px;background:#ffffffb8;box-shadow:0 12px 36px #57508012}.music-video{aspect-ratio:16/9;width:100%;border:0;border-radius:12px;display:block;background:#302b4e}.music-listen audio{width:100%;margin-bottom:14px}.music-listen audio[hidden]{display:none}.music-listen .music-kicker{margin:0 0 12px}.music-listen .social-btn{margin-top:12px;color:#4e407a}
+.music-timeline{list-style:none;border-left:2px solid #ccc4e8;margin:0 0 0 7px;padding-left:28px}.music-timeline li{position:relative;padding-bottom:23px}.music-timeline li:last-child{padding-bottom:0}.music-timeline li:before{content:"";width:11px;height:11px;border-radius:50%;background:#8c80c8;position:absolute;left:-34px;top:8px;box-shadow:0 0 0 4px #f6f2ff}.music-timeline h3{font-size:1.12rem;margin-bottom:5px}
+.music-contact{background:linear-gradient(120deg,#e0def8,#f9dce8 70%,#edf4ec);border:1px solid #fff;border-radius:24px;padding:clamp(25px,5vw,60px);display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}.music-contact p{color:var(--music-muted);max-width:620px}.music-contact h2{margin-bottom:12px}.music-contact .music-actions{margin-top:0}
+@media(max-width:900px){.music-hero,.music-project{grid-template-columns:1fr;gap:30px}.music-wrap{padding:56px 0}.music-shell{padding:0 5%}.music-hero{text-align:center;min-height:auto}.music-hero .music-lead{margin:auto}.music-hero .music-actions{justify-content:center}.music-art{max-width:520px;width:100%;margin:auto;padding:10px}.music-grid{grid-template-columns:1fr}.music-grid .num{margin-bottom:14px}.project-cover{max-width:350px}.music-contact .music-actions{margin-top:4px}}
+@media(prefers-reduced-motion:reduce){.sparkle{animation:none}}
+.music-page .music-hero{min-height:clamp(440px,70vh,650px)}.music-art img{max-width:650px}.music-page .music-actions a{white-space:normal;text-align:center}.music-project>*{min-width:0}@media(max-width:900px){.music-page .music-hero{min-height:auto;gap:20px}.music-art img{max-height:320px}.music-hero h1{font-size:clamp(2.5rem,8vw,4rem)}.music-grid article{padding:24px}}@media(max-width:480px){.music-wrap{padding:40px 0}.music-listen{padding:10px;border-radius:16px}.music-contact{padding:22px}.music-actions a{width:100%}.music-art{padding:0}.music-project .project-cover{max-width:100%}}
+</style>
+</head>
+<body class="music-page">
+<div id="site-header" data-cta-text="Trao đổi dự án →" data-cta-href="#hop-tac"></div><script src="/assets/site.js?v=20261206-clean5"></script>
+<main>
+<section class="music-shell music-hero-shell"><div class="music-wrap music-hero">
+<div><p class="music-kicker">Oeng / Music &amp; Creative Direction</p><h1>Âm nhạc là một <span>cách kể chuyện.</span></h1><p class="music-lead">Từ giai điệu, ca từ đến hình ảnh. Một không gian khám phá âm nhạc nguyên bản, nơi ý tưởng và cảm xúc được kết nối bằng sự sáng tạo và kỷ luật.</p><div class="music-actions"><a class="btn-start" href="#thanh-duong">Khám phá Thanh Dương →</a><a class="btn-outline" href="#dich-vu">Hướng hợp tác</a></div></div>
+<a class="music-art" href="#thanh-duong" aria-label="Xem dự án Thanh Dương"><span class="sparkle s1" aria-hidden="true">✧</span><span class="sparkle s2" aria-hidden="true">✦</span><span class="sparkle s3" aria-hidden="true">✧</span><img src="/assets/Logo%20ch%E1%BB%AF%20Thanh%20D%C6%B0%C6%A1ng%20pastel%20l%E1%BA%A5p%20l%C3%A1nh.png" alt="Logo Thanh Dương" decoding="async"><span class="art-caption">OENG · ORIGINAL MUSIC</span></a>
+</div></section>
+<section id="dich-vu" class="music-shell music-bg"><div class="music-wrap music-section">
+<p class="music-kicker">01 / Creative services</p><h2>Sáng tạo &amp; hợp tác âm nhạc</h2><p class="music-sub">Những hướng sáng tạo có thể trao đổi, từ ý tưởng âm nhạc đến cách một ca khúc xuất hiện trước người nghe.</p>
+<div class="music-grid">
+<article><span class="num">01 / SONGWRITING</span><h3>Sáng tác &amp; phát triển ý tưởng</h3><p>Xây dựng chủ đề, ca từ, giai điệu và cấu trúc bài hát phù hợp với câu chuyện muốn truyền tải.</p></article>
+<article><span class="num">02 / PRODUCTION</span><h3>Phối khí &amp; demo</h3><p>Phát triển bản demo, giai điệu MIDI, lựa chọn nhạc cụ và định hướng sản xuất âm nhạc.</p></article>
+<article><span class="num">03 / MUSIC VISUAL</span><h3>Lyric video &amp; hình ảnh</h3><p>Thiết kế artwork, typography và motion graphic đồng bộ với cảm xúc, nhịp điệu của ca khúc.</p></article>
+</div><p class="music-note">Các hướng hợp tác được trao đổi theo từng dự án. Phạm vi, tiến độ và chi phí sẽ được thống nhất trước khi thực hiện.</p>
+</div></section>
+<section id="thanh-duong" class="music-shell music-project-shell"><div class="music-wrap music-section music-project">
+<div><p class="music-kicker">02 / Original music project</p><h2>Thanh Dương.</h2><p class="music-lead">Một câu chuyện nhẹ nhàng về những khoảnh khắc bình dị, sự gần gũi và cảm xúc chưa kịp gọi thành tên.</p><div class="music-meta"><span>Oeng</span><span>Original music</span><span>Pop</span><span>Lyric video</span></div><p class="music-sub">Dự án kết nối sáng tác, sản xuất âm nhạc và thiết kế hình ảnh. Theo dõi kênh Oeng để khám phá các nội dung âm nhạc được công bố.</p><div class="music-actions"><a class="btn-start" href="https://www.youtube.com/watch?v=pc31tOfhC1g" target="_blank" rel="noopener noreferrer">Xem Thanh Dương trên YouTube →</a><a class="btn-outline" href="/#journey-music">Về hành trình</a></div><img class="project-cover" src="/assets/avt.png" alt="Ảnh bìa Thanh Dương – Oeng" loading="lazy" decoding="async"></div>
+<div><div class="music-listen"><p class="music-kicker">Nghe &amp; xem Thanh Dương</p><iframe class="music-video" src="https://www.youtube-nocookie.com/embed/pc31tOfhC1g" title="Thanh Dương – Oeng" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe><a class="social-btn" href="https://www.youtube.com/watch?v=pc31tOfhC1g" target="_blank" rel="noopener noreferrer">Mở trên YouTube ↗</a></div><p class="music-kicker">Hành trình thực hiện</p><ol class="music-timeline">
+<li><h3>01. Ý tưởng &amp; giai điệu</h3><p>Ghi lại những giai điệu đầu tiên và tìm hướng kể chuyện cho bài hát.</p></li>
+<li><h3>02. Ca từ &amp; phối khí</h3><p>Phát triển lời, cấu trúc bài hát và bản phối từ các phiên bản MIDI.</p></li>
+<li><h3>03. Giọng hát &amp; sản xuất</h3><p>Khám phá cách thu âm, luyện hát và sắp xếp các lớp giọng.</p></li>
+<li><h3>04. Hình ảnh &amp; lyric video</h3><p>Phát triển nhận diện, chuyển động typography và hình ảnh theo nhịp nhạc.</p></li>
+</ol></div>
+</div></section>
+<section id="hop-tac" class="music-shell"><div class="music-wrap music-section"><div class="music-contact"><div><p class="music-kicker">03 / Let's create</p><h2>Cùng kể một câu chuyện mới.</h2><p>Chia sẻ ý tưởng, mục tiêu và phong cách âm nhạc bạn muốn thực hiện để cùng trao đổi hướng phát triển.</p></div><div class="music-actions"><a class="btn-start" href="mailto:truonglofi006@gmail.com?subject=Hop%20tac%20am%20nhac">Trao đổi qua Gmail →</a></div></div></div></section>
+</main>
+<div id="site-footer"></div>
+
+</body>
+</html>
