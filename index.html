@@ -97,10 +97,15 @@
 .about-text h2,.journey-title{font-size:3rem;text-align:center}.intro{text-align:center}
 .accordion-inner{flex-direction:column!important;padding:20px}.accordion-img{width:100%;min-width:0}}
 @media (max-width:480px){.hero-content h1{font-size:2.5rem}.about-text h2,.journey-title{font-size:2.3rem}.accordion-header{font-size:1.1rem;padding:20px}}
+.home-music-slide{background:radial-gradient(ellipse at 50% 35%,#7477b7,#292c57 58%,#171b36);color:#fff;display:flex!important;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:28px;gap:20px;overflow:hidden}
+.home-music-slide img{width:100%;height:auto;max-height:65%;object-fit:contain;filter:drop-shadow(0 8px 28px #16162c65)}.home-music-slide img.video-poster{border-radius:12px}
+.home-music-slide .music-eyebrow{font-size:.78rem;letter-spacing:.2em;font-weight:700}.home-music-slide .music-banner-title{font-size:clamp(1.4rem,3vw,2.2rem);font-weight:800;line-height:1.2}.home-music-slide .music-banner-cta{background:#fff;color:#292c57;border-radius:30px;padding:10px 18px;font-weight:700;font-size:.9rem}
+.home-music-player{margin-top:28px;text-align:left;max-width:450px;background:var(--light-grey);padding:16px;border-radius:12px}.home-music-player p{font-size:.85rem;color:var(--text-grey);margin-bottom:10px}.home-music-player audio{width:100%;display:block}.home-music-player .social-btn{margin-top:8px}.home-music-player [hidden]{display:none!important}
+@media(max-width:1024px){.home-music-player{margin:24px auto 0}.home-music-slide{gap:12px;padding:18px}.home-music-slide img{max-height:55%}}
 </style>
 </head>
 <body>
-<div id="site-header"></div><script src="assets/site.js"></script>
+<div id="site-header"></div><script src="assets/site.js?v=20261206-music2"></script>
 <main>
 
 <section class="hero" aria-label="Giới thiệu">
@@ -108,16 +113,18 @@
     <p class="tagline reveal">ý tưởng / sản phẩm / dịch vụ</p>
     <h1 class="reveal delay-1">KHÔNG GIAN<br>SÁNG TẠO<br>TƯƠNG LAI.</h1>
     <p class="lead reveal delay-2">Kỷ luật của thể thao, sự bay bổng của nghệ thuật, và một trạm dừng chân cho mọi ý tưởng của bạn.</p>
+    <div class="home-music-player reveal delay-2"><p>OENG / THANH DƯƠNG</p><audio controls preload="none" hidden aria-label="Nghe Thanh Dương"></audio><a class="social-btn" href="am-nhac.html#thanh-duong">▶ Nghe &amp; xem Thanh Dương</a> <a class="social-btn" href="https://www.youtube.com/watch?v=pc31tOfhC1g" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div>
   </div>
   <div class="hero-slider-container reveal delay-3">
     <div class="slider" id="slider" aria-roledescription="carousel" aria-label="Sản phẩm nổi bật">
       <div class="slides" id="slideTrack">
+        <div class="slide"><a class="home-music-slide" href="am-nhac.html#thanh-duong"><span class="music-eyebrow">OENG / ORIGINAL MUSIC</span><img src="assets/music/thanh-duong-logo.webp" alt="Thanh Dương – Oeng" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/pc31tOfhC1g/hqdefault.jpg';this.classList.add('video-poster')"><span class="music-banner-title">Thanh Dương</span><span class="music-banner-cta">Khám phá &amp; nghe nhạc →</span></a></div>
         <div class="slide"><a href="ao-dau.html"><img src="aos dau nvt.png" alt="Áo Đấu NVT"></a></div>
         <div class="slide"><a href="font.html"><img src="banner font bnt do 5.png" alt="Font BNT" loading="lazy"></a></div>
       </div>
       <button type="button" class="slider-btn prev-btn" aria-label="Slide trước">&#10094;</button>
       <button type="button" class="slider-btn next-btn" aria-label="Slide sau">&#10095;</button>
-      <div class="slider-dots"><button type="button" class="dot active" aria-label="Chuyển đến slide 1"></button><button type="button" class="dot" aria-label="Chuyển đến slide 2"></button></div>
+      <div class="slider-dots"><button type="button" class="dot active" aria-label="Chuyển đến slide 1"></button><button type="button" class="dot" aria-label="Chuyển đến slide 2"></button><button type="button" class="dot" aria-label="Chuyển đến slide 3"></button></div>
     </div>
   </div>
 </section>
@@ -212,12 +219,10 @@
           <div class="social-follow-box"><p class="social-follow-title">Khám phá hành trình âm nhạc:</p><div class="social-buttons">
             <a href="am-nhac.html#thanh-duong" class="social-btn">Dự án Thanh Dương</a>
             <a href="am-nhac.html" class="social-btn">Dịch vụ âm nhạc</a>
-            <a href="https://www.youtube.com/@oeng287" target="_blank" rel="noopener noreferrer" class="social-btn">YouTube Oeng</a>
+            <a href="https://www.youtube.com/watch?v=pc31tOfhC1g" target="_blank" rel="noopener noreferrer" class="social-btn">Xem Thanh Dương trên YouTube</a>
           </div></div>
         </div>
-        <div class="accordion-img"><a href="am-nhac.html#thanh-duong" aria-label="Khám phá Thanh Dương" style="display:block;border-radius:12px;overflow:hidden;background:#191c1e"><svg viewBox="0 0 420 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Minh họa âm nhạc Oeng – Thanh Dương" style="display:block;width:100%;height:auto">
-          <rect width="420" height="320" fill="#191c1e"/><circle cx="306" cy="146" r="104" fill="#262a2d" stroke="#43474b"/><circle cx="306" cy="146" r="84" fill="none" stroke="#43474b"/><circle cx="306" cy="146" r="63" fill="none" stroke="#43474b"/><circle cx="306" cy="146" r="32" fill="#e02120"/><circle cx="306" cy="146" r="5" fill="#191c1e"/><text x="27" y="43" fill="#fff" font-family="Inter,Arial,sans-serif" font-size="13" letter-spacing="4">OENG / MUSIC</text><text x="27" y="228" fill="#fff" font-family="Inter,Arial,sans-serif" font-weight="800" font-size="39">thanh</text><text x="27" y="268" fill="#fff" font-family="Inter,Arial,sans-serif" font-weight="800" font-size="39">dương.</text><path d="M28 294H390" stroke="#e02120" stroke-width="3"/>
-        </svg></a></div>
+        <div class="accordion-img"><a href="am-nhac.html#thanh-duong" aria-label="Khám phá Thanh Dương" style="display:block;border-radius:12px;overflow:hidden;background:#191c1e"><img src="assets/music/thanh-duong-logo.webp" alt="Thanh Dương – Oeng" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/pc31tOfhC1g/hqdefault.jpg';this.classList.add('video-poster')"></a></div>
       </div></div>
     </div>
   </div>
@@ -291,6 +296,9 @@ function openAndScrollJourney(id){
   setTimeout(()=>item.scrollIntoView({behavior:'smooth',block:'start'}),50);
 }
 addEventListener('load',()=>{if(location.hash.startsWith('#journey-'))openAndScrollJourney(location.hash.slice(1));});
+</script>
+<script>
+(function(){const a=document.querySelector('.home-music-player audio');fetch('assets/music/thanh-duong.mp3',{method:'HEAD'}).then(r=>{if(r.ok&&!(r.headers.get('content-type')||'').includes('text/html')){a.src='assets/music/thanh-duong.mp3';a.hidden=false;}}).catch(()=>{});})();
 </script>
 </body>
 </html>

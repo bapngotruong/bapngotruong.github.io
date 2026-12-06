@@ -19,7 +19,7 @@
     <div class="nav-container" id="navContainer"><nav aria-label="Menu chính"><ul>
       <li>${a('/#about', 'Về')}</li>
       ${dd('Hành trình', a('/#journey-badminton', 'Cầu Lông') + a('/#journey-running', 'Chạy Bộ') + a('/#journey-ironman', 'Ironman') + a('/#journey-psychology', 'Phân Tích Tâm Lý') + a('/#journey-music', 'Âm Nhạc'))}
-      ${dd('Dịch vụ', a('thiet-ke', 'Thiết Kế Theo Yêu Cầu') + a('tu-van', 'Tư Vấn Tình Cảm') + a('ao-dau', 'Áo Đấu') + a('livestream-dich-vu', 'Quay &amp; Livestream') + a('font', 'Bộ Font Độc Quyền') + a('am-nhac.html', 'Sáng Tác &amp; Sản Xuất Âm Nhạc'))}
+      ${dd('Dịch vụ', a('thiet-ke', 'Thiết Kế Theo Yêu Cầu') + a('tu-van', 'Tư Vấn Tình Cảm') + a('ao-dau', 'Áo Đấu') + a('livestream-dich-vu', 'Quay &amp; Livestream') + a('font', 'Bộ Font Độc Quyền') + a('am-nhac.html', 'Dịch Vụ Âm Nhạc'))}
       ${dd('Liên hệ', ext('https://web.facebook.com/truong.bapngo.2k6', 'Facebook') + ext('https://zalo.me/0337439799', 'Zalo') + ext('https://www.tiktok.com/@ngotruong2406', 'TikTok') + '<a href="mailto:truonglofi006@gmail.com">Gmail</a>')}
       <li><a href="tai-khoan" id="navAuth"${cur('tai-khoan')}>Đăng nhập</a></li>
     </ul></nav><a href="${ctaHref}" class="btn-start">${ctaText}</a></div></header>`;
