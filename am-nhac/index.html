@@ -1,68 +1,171 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="vi">
-<head>
-<link rel="canonical" href="https://bapngotruong.github.io/am-nhac/">
-<script>if(location.pathname.endsWith('/index.html'))history.replaceState(history.state,'',location.pathname.slice(0,-10)+location.search+location.hash);</script>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Âm nhạc &amp; Sáng tạo | Oeng — Ngô Văn Trường</title>
-<meta name="description" content="Khám phá hành trình sáng tác của Oeng, dự án Thanh Dương và các hướng hợp tác sáng tạo âm nhạc, phối khí, lyric video.">
-<link rel="icon" href="/icon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=20261206-clean5">
-<style>
-body.music-page{--music-ink:#302b4e;--music-muted:#534d70;--music-purple:#554780;--music-lavender:#a2a5ef;--music-border:#d9d4ec;--accent:#554780;--brand-red:#554780;--brand-black:#302b4e;--text-grey:#534d70;--light-grey:#f5f2ff;color:var(--music-ink);background:#faf8ff}
-.music-page header{background:#fbfafff5}.music-page footer{background:#f0eaf9;border-color:#e5dcef}
-.music-page main{overflow:hidden}.music-shell{padding:0 8%}.music-wrap{max-width:1200px;margin:auto;padding:88px 0}
-.music-kicker{font-size:.75rem;font-weight:700;letter-spacing:.17em;text-transform:uppercase;color:var(--music-purple);margin-bottom:16px}
-.music-hero-shell{position:relative;background:linear-gradient(180deg,#a0a4ed 0%,#c9cfee 43%,#edf3ed 76%,#f7c8d8 100%);isolation:isolate}
-.music-hero-shell:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 18% 55%,#ffffff80,transparent 65%)}
-.music-hero{min-height:650px;display:grid;grid-template-columns:1fr 1.05fr;gap:60px;align-items:center}
-.music-hero h1{font-size:clamp(2.8rem,5.3vw,5rem);line-height:1.08;letter-spacing:-.055em;margin:0 0 24px}.music-hero h1 span{display:block;color:#4c3c7c}
-.music-lead{font-size:1.1rem;line-height:1.8;color:var(--music-muted);max-width:570px}
-.music-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:26px}.music-page .btn-start{background:#4f427c;color:#fff}.music-page .btn-start:hover{background:#382c62}.music-page .btn-outline{border-color:#51437f;color:#3e3465;background:#ffffff38}.music-page .btn-outline:hover{background:#51437f;color:#fff}
-.music-art{position:relative;display:grid;place-items:center;text-align:center;min-width:0;gap:15px;padding:32px 0}.music-art img{width:100%;height:auto;max-height:480px;object-fit:contain;filter:drop-shadow(0 12px 24px #8272b329)}.music-art .art-caption{font-size:.73rem;font-weight:700;letter-spacing:.2em;color:#514373}
-.music-art .sparkle{position:absolute;color:#fff;font-size:clamp(16px,2.6vw,32px);text-shadow:0 0 16px #fff;animation:shimmer 4s ease-in-out infinite;pointer-events:none}.sparkle.s1{top:9%;left:8%}.sparkle.s2{right:5%;top:23%;animation-delay:1.4s}.sparkle.s3{bottom:17%;left:18%;animation-delay:2s}@keyframes shimmer{0%,100%{opacity:.5;transform:scale(.9)}50%{opacity:1;transform:scale(1.13)}}
-.music-section h2{font-size:clamp(2rem,4vw,3.4rem);line-height:1.15;letter-spacing:-.04em;margin-bottom:18px}.music-sub{color:var(--music-muted);max-width:750px;margin-bottom:30px;line-height:1.8}
-.music-bg{background:linear-gradient(135deg,#f5f1ff,#f9eef4)}.music-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.music-grid article{padding:28px;background:#ffffffb8;border:1px solid #fff;border-radius:20px;box-shadow:0 12px 35px #5750800b}.music-grid article:nth-child(2){background:#e9eff9}.music-grid article:nth-child(3){background:#fbeaf2}.music-grid .num{display:block;font-size:.77rem;font-weight:700;letter-spacing:.08em;color:var(--music-purple);margin:0 0 30px}.music-grid h3{font-size:1.22rem;line-height:1.4;margin-bottom:12px}.music-grid p,.music-timeline p{color:var(--music-muted);line-height:1.8}.music-note{font-size:.87rem;color:var(--music-muted);margin-top:20px}
-.music-project-shell{background:linear-gradient(180deg,#faf8ff,#eff3fb 65%,#f9f3f8)}.music-project{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px;align-items:start}.music-project h2{font-size:clamp(2.5rem,5vw,4.4rem)}.music-project .music-sub{margin-bottom:20px}.project-cover{display:block;width:100%;max-width:390px;height:auto;border-radius:18px;margin:25px 0 0;box-shadow:0 16px 42px #6a5f9021}.music-meta{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}.music-meta span{background:#f0ebfd;border:1px solid var(--music-border);padding:6px 12px;border-radius:20px;font-size:.8rem;font-weight:600;color:#51437c}
-.music-listen{margin:0 0 35px;padding:18px;border:1px solid #fff;border-radius:22px;background:#ffffffb8;box-shadow:0 12px 36px #57508012}.music-video{aspect-ratio:16/9;width:100%;border:0;border-radius:12px;display:block;background:#302b4e}.music-listen audio{width:100%;margin-bottom:14px}.music-listen audio[hidden]{display:none}.music-listen .music-kicker{margin:0 0 12px}.music-listen .social-btn{margin-top:12px;color:#4e407a}
-.music-timeline{list-style:none;border-left:2px solid #ccc4e8;margin:0 0 0 7px;padding-left:28px}.music-timeline li{position:relative;padding-bottom:23px}.music-timeline li:last-child{padding-bottom:0}.music-timeline li:before{content:"";width:11px;height:11px;border-radius:50%;background:#8c80c8;position:absolute;left:-34px;top:8px;box-shadow:0 0 0 4px #f6f2ff}.music-timeline h3{font-size:1.12rem;margin-bottom:5px}
-.music-contact{background:linear-gradient(120deg,#e0def8,#f9dce8 70%,#edf4ec);border:1px solid #fff;border-radius:24px;padding:clamp(25px,5vw,60px);display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}.music-contact p{color:var(--music-muted);max-width:620px}.music-contact h2{margin-bottom:12px}.music-contact .music-actions{margin-top:0}
-@media(max-width:900px){.music-hero,.music-project{grid-template-columns:1fr;gap:30px}.music-wrap{padding:56px 0}.music-shell{padding:0 5%}.music-hero{text-align:center;min-height:auto}.music-hero .music-lead{margin:auto}.music-hero .music-actions{justify-content:center}.music-art{max-width:520px;width:100%;margin:auto;padding:10px}.music-grid{grid-template-columns:1fr}.music-grid .num{margin-bottom:14px}.project-cover{max-width:350px}.music-contact .music-actions{margin-top:4px}}
-@media(prefers-reduced-motion:reduce){.sparkle{animation:none}}
-.music-page .music-hero{min-height:clamp(440px,70vh,650px)}.music-art img{max-width:650px}.music-page .music-actions a{white-space:normal;text-align:center}.music-project>*{min-width:0}@media(max-width:900px){.music-page .music-hero{min-height:auto;gap:20px}.music-art img{max-height:320px}.music-hero h1{font-size:clamp(2.5rem,8vw,4rem)}.music-grid article{padding:24px}}@media(max-width:480px){.music-wrap{padding:40px 0}.music-listen{padding:10px;border-radius:16px}.music-contact{padding:22px}.music-actions a{width:100%}.music-art{padding:0}.music-project .project-cover{max-width:100%}}
-</style>
-</head>
-<body class="music-page">
-<div id="site-header" data-cta-text="Trao đổi dự án →" data-cta-href="#hop-tac"></div><script src="/assets/site.js?v=20261206-social8"></script>
-<main>
-<section class="music-shell music-hero-shell"><div class="music-wrap music-hero">
-<div><p class="music-kicker">Oeng / Music &amp; Creative Direction</p><h1>Âm nhạc là một <span>cách kể chuyện.</span></h1><p class="music-lead">Mình là Oeng. Đây là nơi mình chia sẻ những bài nhạc tự sáng tác, quá trình làm nhạc và các dự án hình ảnh đi cùng ca khúc.</p><div class="music-actions"><a class="btn-start" href="#thanh-duong">Khám phá Thanh Dương →</a><a class="btn-outline" href="#dich-vu">Hướng hợp tác</a></div></div>
-<a class="music-art" href="#thanh-duong" aria-label="Xem dự án Thanh Dương"><span class="sparkle s1" aria-hidden="true">✧</span><span class="sparkle s2" aria-hidden="true">✦</span><span class="sparkle s3" aria-hidden="true">✧</span><img src="/assets/Logo%20ch%E1%BB%AF%20Thanh%20D%C6%B0%C6%A1ng%20pastel%20l%E1%BA%A5p%20l%C3%A1nh.png" alt="Logo Thanh Dương" decoding="async"><span class="art-caption">OENG · ORIGINAL MUSIC</span></a>
-</div></section>
-<section id="dich-vu" class="music-shell music-bg"><div class="music-wrap music-section">
-<p class="music-kicker">01 / Creative services</p><h2>Sáng tạo &amp; hợp tác âm nhạc</h2><p class="music-sub">Nếu bạn có ý tưởng cho một bài hát hoặc cần phần hình ảnh cho ca khúc, mình có thể cùng bạn trao đổi về những phần dưới đây.</p>
-<div class="music-grid">
-<article><span class="num">01 / SONGWRITING</span><h3>Sáng tác &amp; phát triển ý tưởng</h3><p>Cùng phát triển ý tưởng, lời hát và giai điệu cho ca khúc.</p></article>
-<article><span class="num">02 / PRODUCTION</span><h3>Phối khí &amp; demo</h3><p>Lên bản demo MIDI, thử các nhạc cụ và tìm hướng phối phù hợp.</p></article>
-<article><span class="num">03 / MUSIC VISUAL</span><h3>Lyric video &amp; hình ảnh</h3><p>Thiết kế ảnh bìa, chữ và hiệu ứng chuyển động cho lyric video.</p></article>
-</div><p class="music-note">Các hướng hợp tác được trao đổi theo từng dự án. Phạm vi, tiến độ và chi phí sẽ được thống nhất trước khi thực hiện.</p>
-</div></section>
-<section id="thanh-duong" class="music-shell music-project-shell"><div class="music-wrap music-section music-project">
-<div><p class="music-kicker">02 / Original music project</p><h2>Thanh Dương.</h2><p class="music-lead">Một bài hát về hai người dần trở nên thân thiết qua những lần đi chơi, mua trà và những cuộc hẹn bình thường, nhưng vẫn chưa ai nói rõ tình cảm của mình.</p><div class="music-meta"><span>Oeng</span><span>Original music</span><span>Pop</span><span>Lyric video</span></div><p class="music-sub">Mình tự phát triển giai điệu, lời bài hát và phần hình ảnh cho Thanh Dương. Bạn có thể nghe bản được công bố trên YouTube ở ngay bên cạnh.</p><div class="music-actions"><a class="btn-start" href="https://www.youtube.com/watch?v=pc31tOfhC1g" target="_blank" rel="noopener noreferrer">Xem Thanh Dương trên YouTube →</a><a class="btn-outline" href="/#journey-music">Về hành trình</a></div><img class="project-cover" src="/assets/avt.png" alt="Ảnh bìa Thanh Dương – Oeng" loading="lazy" decoding="async"></div>
-<div><div class="music-listen"><p class="music-kicker">Nghe &amp; xem Thanh Dương</p><iframe class="music-video" src="https://www.youtube-nocookie.com/embed/pc31tOfhC1g" title="Thanh Dương – Oeng" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe><a class="social-btn" href="https://www.youtube.com/watch?v=pc31tOfhC1g" target="_blank" rel="noopener noreferrer">Mở trên YouTube ↗</a></div><p class="music-kicker">Hành trình thực hiện</p><ol class="music-timeline">
-<li><h3>01. Ý tưởng &amp; giai điệu</h3><p>Thử các giai điệu và chọn câu chuyện cho bài hát.</p></li>
-<li><h3>02. Ca từ &amp; phối khí</h3><p>Phát triển lời, cấu trúc bài hát và bản phối từ các phiên bản MIDI.</p></li>
-<li><h3>03. Giọng hát &amp; sản xuất</h3><p>Khám phá cách thu âm, luyện hát và sắp xếp các lớp giọng.</p></li>
-<li><h3>04. Hình ảnh &amp; lyric video</h3><p>Thiết kế logo, ảnh bìa và chuyển động của lời hát theo nhạc.</p></li>
-</ol></div>
-</div></section>
-<section id="hop-tac" class="music-shell"><div class="music-wrap music-section"><div class="music-contact"><div><p class="music-kicker">03 / Let's create</p><h2>Bạn có ý tưởng muốn thực hiện?</h2><p>Bạn có thể gửi mình ý tưởng, bản demo hoặc vài bài nhạc tham khảo để cùng trao đổi.</p></div><div class="music-actions"><a class="btn-start" href="mailto:truonglofi006@gmail.com?subject=Hop%20tac%20am%20nhac">Trao đổi qua Gmail →</a></div></div></div></section>
-</main>
-<div id="site-footer"></div>
-
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Oeng — Thanh Dương và những câu chuyện bằng nhạc | Ngô Văn Trường</title>
+    <meta
+      name="description"
+      content="Nghe Thanh Dương của Oeng, xem video lời bài hát và tìm hiểu cách mình viết nhạc, làm bản phối và thiết kế hình ảnh cho ca khúc."
+    />
+    <link rel="canonical" href="https://bapngotruong.github.io/am-nhac/" />
+    <meta property="og:locale" content="vi_VN" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Oeng — Thanh Dương và những câu chuyện bằng nhạc | Ngô Văn Trường" />
+    <meta
+      property="og:description"
+      content="Nghe Thanh Dương của Oeng, xem video lời bài hát và tìm hiểu cách mình viết nhạc, làm bản phối và thiết kế hình ảnh cho ca khúc."
+    />
+    <meta property="og:url" content="https://bapngotruong.github.io/am-nhac/" />
+    <meta property="og:image" content="https://bapngotruong.github.io/assets/img/thanh-duong.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0a0a0a" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/favicon/apple-touch-icon.png" />
+    <link
+      rel="preload"
+      href="/assets/fonts/inter-tight-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/assets/style.css?v=20261216" />
+    <link rel="stylesheet" href="/assets/media.css?v=20261216" />
+    <link rel="stylesheet" href="/assets/creative.css?v=20261216" />
+  </head>
+  <body>
+    <div id="site-header"><a href="/">Ngô Văn Trường</a><a href="#contact">Liên hệ</a></div>
+    <main id="main">
+      <section class="creative-hero music">
+        <div class="wrap">
+          <div class="hero-type">
+            <p class="eyebrow">Oeng · Âm nhạc</p>
+            <h1>Chuyện kể bằng âm nhạc<span>.</span></h1>
+            <p>
+              Mình là Trường. Khi viết nhạc, mình dùng tên Oeng. Mình thích kể lại những khoảnh khắc đời
+              thường bằng giai điệu, lời hát và hình ảnh.
+            </p>
+            <div class="creative-actions">
+              <a
+                class="btn"
+                data-video="pc31tOfhC1g"
+                href="https://www.youtube.com/watch?v=pc31tOfhC1g"
+                aria-label="Nghe Thanh Dương"
+                ><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#play"></use></svg>Nghe
+                Thanh Dương</a
+              >
+              <a class="inline-link" href="#dich-vu"
+                >Hợp tác
+                <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow-down"></use></svg
+              ></a>
+            </div>
+          </div>
+          <a href="#thanh-duong" class="album-sleeve" aria-label="Khám phá câu chuyện của Thanh Dương"
+            ><div class="record">
+              <span></span
+              ><img
+                src="/assets/img/thanh-duong.webp"
+                alt="Bìa ca khúc Thanh Dương"
+                width="1080"
+                height="1080"
+                fetchpriority="high"
+                decoding="async"
+              /></div
+          ></a>
+        </div>
+      </section>
+      <section id="thanh-duong" class="wrap section story-grid">
+        <div>
+          <p class="eyebrow">Oeng · Pop</p>
+          <h2>Thanh Dương<span>.</span></h2>
+          <p>
+            Hai người rủ nhau đi chơi, mua trà rồi lại hẹn lần sau. Cứ thế, họ dần thân thiết hơn mà chưa ai
+            nói rõ tình cảm của mình.
+          </p>
+          <p>
+            Từ những cuộc hẹn ấy, mình viết giai điệu và lời cho <em>Thanh Dương</em>, thử các bản phối MIDI
+            rồi tìm cách thu và xếp lớp giọng hát. Cuối cùng là vẽ tên bài hát, làm ảnh bìa và cho từng câu
+            chữ chuyển động theo nhạc.
+          </p>
+          <a class="inline-link" href="/#journey-music"
+            >Hành trình viết nhạc
+            <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow-right"></use></svg
+          ></a>
+        </div>
+        <div>
+          <a
+            class="watch music-video"
+            data-video="pc31tOfhC1g"
+            href="https://www.youtube.com/watch?v=pc31tOfhC1g"
+            aria-label="Phát video lời bài hát Thanh Dương"
+            ><img
+              src="/assets/img/lettering.webp"
+              alt="Chữ Thanh Dương do Trường thiết kế"
+              width="1000"
+              height="750"
+              loading="lazy"
+              decoding="async" /><span class="play"
+              ><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#play"></use></svg></span
+          ></a>
+          <a
+            class="inline-link"
+            href="https://www.youtube.com/watch?v=pc31tOfhC1g"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Mở trên YouTube
+            <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow-up-right"></use></svg
+          ></a>
+        </div>
+      </section>
+      <section class="section wrap story-grid services" id="dich-vu">
+        <div>
+          <p class="eyebrow">Hợp tác cùng Oeng</p>
+          <h2>Từ bản thu thử đến video lời bài hát<span>.</span></h2>
+          <p>
+            Bạn có thể gửi một đoạn giai điệu, bản thu thử hoặc vài bài hát tham khảo. Mình sẽ cùng bạn thống
+            nhất phần việc, thời hạn và chi phí trước khi bắt đầu.
+          </p>
+        </div>
+        <ol class="offerings">
+          <li>
+            <span>01</span>
+            <div>
+              <h3>Viết nhạc</h3>
+              <p>Phát triển câu chuyện, thử giai điệu và tìm lời cho từng đoạn.</p>
+            </div>
+          </li>
+          <li>
+            <span>02</span>
+            <div>
+              <h3>Phối khí và thu thử</h3>
+              <p>Làm bản MIDI, thử nhạc cụ và chọn hướng phối phù hợp với chất giọng.</p>
+            </div>
+          </li>
+          <li>
+            <span>03</span>
+            <div>
+              <h3>Hình ảnh cho ca khúc</h3>
+              <p>Thiết kế ảnh bìa, vẽ chữ và làm chuyển động cho video lời bài hát.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+      <section class="section callout music" id="hop-tac">
+        <div class="wrap">
+          <h2>Cùng làm một bài hát?</h2>
+          <a
+            class="btn"
+            href="mailto:truonglofi006@gmail.com?subject=H%E1%BB%A3p%20t%C3%A1c%20%C3%A2m%20nh%E1%BA%A1c"
+            >Gửi ý tưởng cho Oeng
+            <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow-up-right"></use></svg
+          ></a>
+        </div>
+      </section>
+    </main>
+    <div id="site-footer">
+      <a href="mailto:truonglofi006@gmail.com" id="contact">truonglofi006@gmail.com</a>
+    </div>
+    <script src="/assets/site.js?v=20261216"></script>
+    <script src="/assets/media.js?v=20261216"></script>
+  </body>
 </html>
