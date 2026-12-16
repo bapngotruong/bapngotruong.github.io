@@ -1,0 +1,465 @@
+.broadcast {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.broadcast h2 {
+  margin-top: 16px;
+  font-size: clamp(2.1rem, 3.7vw, 3.5rem);
+  letter-spacing: -0.022em;
+  line-height: 1.1;
+}
+
+.broadcast h3 {
+  font-size: clamp(1.5rem, 2.25vw, 2rem);
+  font-weight: 650;
+  letter-spacing: -0.018em;
+  line-height: 1.17;
+}
+
+.ls-hero {
+  color: white;
+  background: #0a0a0a;
+}
+
+.ls-hero .wrap {
+  padding-block: clamp(52px, 6.5vw, 104px);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3%;
+  align-items: center;
+}
+
+.ls-hero h1 {
+  margin-top: 24px;
+  font-size: clamp(2.2rem, 5vw, 4.65rem);
+  font-weight: 720;
+  line-height: 1.05;
+  letter-spacing: -0.021em;
+}
+
+.ls-hero h1 span {
+  color: var(--red);
+}
+
+.ls-intro {
+  margin: 24px 0 32px;
+  font-size: clamp(1rem, 1.28vw, 1.2rem);
+  line-height: 1.65;
+  color: #c5c5c5;
+  max-width: 47ch;
+}
+
+.ls-actions,
+.ls-text-link {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 26px;
+}
+
+.ls-text-link {
+  display: inline-flex;
+  font-weight: 620;
+  font-size: 0.94rem;
+  min-height: 44px;
+  gap: 10px;
+}
+
+.ls-text-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+#ls-demo {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.ls-plans,
+.ls-process ol {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: clamp(30px, 3.6vw, 56px);
+  gap: clamp(14px, 1.5vw, 24px);
+}
+
+.ls-plans article {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(24px, 2.5vw, 40px);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: white;
+  --secondary: var(--muted);
+}
+
+.ls-plans .ls-featured {
+  background: #151515;
+  color: white;
+  border-color: #151515;
+  --secondary: #c5c5c5;
+}
+
+.ls-plans article > p:first-of-type {
+  min-height: 3.1em;
+  margin: 10px 0 18px;
+  color: var(--secondary);
+  line-height: 1.55;
+  font-size: 0.95rem;
+}
+
+.ls-price {
+  font:
+    660 clamp(1.15rem, 1.85vw, 1.75rem)/1.2 'Inter Tight',
+    sans-serif;
+  letter-spacing: -0.025em;
+}
+
+.ls-price small {
+  display: block;
+  margin-top: 5px;
+  color: var(--secondary);
+  font:
+    450 0.86rem/1.5 'Inter',
+    sans-serif;
+  letter-spacing: 0;
+}
+
+.ls-plans ul {
+  list-style: none;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+  margin: 24px 0 36px;
+}
+
+.ls-featured ul {
+  border-color: #444;
+}
+
+.ls-plans li {
+  display: flex;
+  gap: 14px;
+  line-height: 1.55;
+  font-size: 0.96rem;
+}
+
+.ls-plans li + li {
+  margin-top: 12px;
+}
+
+.ls-plans li::before {
+  content: '';
+  width: 13px;
+  height: 7px;
+  flex: none;
+  margin: 0.42em 0 0 1px;
+  border: solid var(--red);
+  border-width: 0 0 2px 2px;
+  transform: rotate(-45deg);
+}
+
+.ls-plans .btn {
+  margin-top: auto;
+  padding-inline: 14px;
+  text-align: center;
+  white-space: normal;
+}
+
+.ls-process {
+  background: #ecece9;
+}
+
+.ls-process ol {
+  list-style: none;
+  gap: clamp(32px, 4vw, 64px);
+  counter-reset: steps;
+}
+
+.ls-process li {
+  border-top: 1px solid #c7c7c4;
+  padding-top: 24px;
+  counter-increment: steps;
+}
+
+.ls-process li::before {
+  content: counter(steps, decimal-leading-zero);
+  display: block;
+  margin-bottom: 24px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #b71b0e;
+}
+
+.ls-process li p,
+.ls-questions p,
+.ls-guide {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.ls-process li p {
+  margin-top: 14px;
+}
+
+.ls-split {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  gap: clamp(36px, 5vw, 80px);
+}
+
+.ls-split > * {
+  min-width: 0;
+}
+
+.ls-questions details {
+  border-bottom: 1px solid var(--line);
+}
+
+.ls-questions summary {
+  min-height: 54px;
+  padding-block: 22px;
+  font-size: clamp(1.05rem, 1.3vw, 1.22rem);
+  font-weight: 620;
+  letter-spacing: -0.02em;
+  line-height: 1.45;
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.ls-questions details:first-child summary {
+  padding-top: 0;
+}
+
+.ls-questions summary::-webkit-details-marker {
+  display: none;
+}
+
+.ls-questions summary::after {
+  content: '';
+  flex: none;
+  width: 18px;
+  height: 18px;
+  background:
+    linear-gradient(currentColor 0 0) center/100% 2px no-repeat,
+    linear-gradient(currentColor 0 0) center/2px 100% no-repeat;
+}
+
+.ls-questions details[open] summary::after {
+  color: var(--red);
+  background-size:
+    100% 2px,
+    0 0;
+}
+
+.ls-questions p {
+  padding: 0 32px 24px 0;
+}
+
+#ls-form {
+  border-top: 1px solid var(--line);
+}
+
+.ls-guide {
+  max-width: 40ch;
+  margin: 18px 0 10px;
+}
+
+.ls-fields,
+.ls-extras {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.ls-wide {
+  grid-column: 1/-1;
+}
+
+#ls-booking :is(label, legend) {
+  display: block;
+  color: var(--ink);
+  font-size: 0.93rem;
+  line-height: 1.5;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+#ls-booking :is(legend, label) span {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+#ls-booking :is(input:not([type='checkbox']), textarea, select) {
+  width: 100%;
+  min-width: 0;
+  background: white;
+  color: var(--ink);
+  border: 1px solid #969696;
+  border-radius: 10px;
+  display: block;
+  font: inherit;
+  font-size: 1rem;
+  line-height: 1.5;
+  min-height: 50px;
+  padding: 12px;
+  resize: vertical;
+}
+
+#ls-booking :is(input, textarea, select):focus-visible,
+.ls-questions summary:focus-visible {
+  outline: 2px solid #c52115;
+  outline-offset: 3px;
+}
+
+#ls-booking textarea::placeholder {
+  color: #666;
+}
+
+#ls-booking [aria-invalid='true'] {
+  border-color: #ab1a0f;
+}
+
+.ls-error {
+  color: #ab1a0f;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  display: block;
+  margin-top: 6px;
+}
+
+.ls-error:empty {
+  display: none;
+}
+
+#ls-addons {
+  min-width: 0;
+  margin: 24px 0;
+  border: 0;
+}
+
+.ls-extras {
+  gap: 0 20px;
+}
+
+#ls-booking .ls-extras label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  cursor: pointer;
+  font-weight: 450;
+  margin: 0;
+}
+
+.ls-extras input {
+  cursor: pointer;
+  width: 19px;
+  height: 19px;
+  flex: none;
+  accent-color: #c52115;
+}
+
+#ls-preview .ls-actions,
+#ls-booking > button {
+  margin-top: 20px;
+}
+
+#ls-preview {
+  padding-top: 28px;
+}
+
+#ls-status:not(:empty) {
+  line-height: 1.55;
+  font-size: 0.95rem;
+  margin-top: 18px;
+}
+
+@media (min-width: 901px) and (max-width: 1070px) {
+  .ls-plans article {
+    padding: 22px 16px;
+  }
+
+  .ls-plans .btn {
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 900px) {
+  .ls-hero .wrap,
+  .ls-plans,
+  .ls-process ol,
+  .ls-split {
+    grid-template-columns: 1fr;
+  }
+
+  .ls-hero .wrap {
+    gap: 44px;
+  }
+
+  .ls-hero h1 {
+    font-size: clamp(1.9rem, 10vw, 4.5rem);
+  }
+
+  #ls-demo {
+    max-width: 540px;
+    justify-self: center;
+  }
+
+  .ls-plans article > p:first-of-type {
+    min-height: 0;
+  }
+
+  .ls-price {
+    font-size: clamp(1.2rem, 5.6vw, 1.65rem);
+  }
+
+  .ls-process li::before {
+    margin-bottom: 12px;
+  }
+}
+
+@media (max-width: 540px) {
+  .ls-fields,
+  .ls-extras {
+    grid-template-columns: 1fr;
+  }
+
+  .ls-actions {
+    gap: 8px 20px;
+  }
+
+  .ls-actions .btn {
+    padding-inline: 18px;
+  }
+
+  .ls-text-link {
+    font-size: 0.9rem;
+    gap: 6px;
+  }
+
+  .ls-questions p {
+    padding-right: 0;
+  }
+}
+
+@media (max-width: 360px) {
+  .ls-actions {
+    column-gap: 14px;
+  }
+
+  .ls-actions .btn {
+    font-size: 0.875rem;
+    padding-inline: 14px;
+    gap: 6px;
+  }
+
+  .ls-plans article {
+    padding-inline: 16px;
+  }
+}

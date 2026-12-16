@@ -1,306 +1,242 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="vi">
-<head>
-<link rel="canonical" href="https://bapngotruong.github.io/tu-van/">
-<script>if(location.pathname.endsWith('/index.html'))history.replaceState(history.state,'',location.pathname.slice(0,-10)+location.search+location.hash);</script>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tư Vấn Tình Cảm &amp; Mối Quan Hệ | Ôeng</title>
-<meta name="description" content="Tư vấn 1-1 về tình cảm và mối quan hệ cùng Ôeng, dựa trên phân tích tâm lý học hành vi. Chọn gói 30/60 phút, 3 buổi chuyên sâu hoặc đồng hành 2 tháng.">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Tư Vấn Tình Cảm &amp; Mối Quan Hệ | Ôeng">
-<meta property="og:description" content="Trao đổi về tình cảm, giao tiếp và các lựa chọn trong mối quan hệ.">
-<meta property="og:image" content="https://bapngotruong.github.io/Thumbnail%20yeu%20nguoi%20or%20yeu%20dopamine.png">
-<link rel="icon" href="/icon.svg" type="image/svg+xml">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-8JM5VVPJ3H"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-8JM5VVPJ3H');</script>
-<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","yrsd07ghmy");</script>
-<link rel="stylesheet" href="/assets/style.css?v=20261206-clean5">
-<style>
-/* --- HIỆU ỨNG KÉO ĐẾN ĐÂU HIỆN ĐẾN ĐÓ --- */
-.reveal {
-    opacity: 0;
-    transform: translateY(30px);
-    transition: all 0.8s ease-out;
-    will-change: opacity, transform;
-}
-.reveal.active {
-    opacity: 1;
-    transform: translateY(0);
-}
-.reveal-left {
-    opacity: 0;
-    transform: translateX(-40px);
-    transition: all 0.8s ease-out;
-}
-.reveal-left.active { opacity: 1; transform: translateX(0); }
-.delay-1 { transition-delay: 0.1s; }
-.delay-2 { transition-delay: 0.2s; }
-.delay-3 { transition-delay: 0.3s; }
-/* --------------------------------------- */
-
-:root{--consult-bg:#fff0f5;--consult-dark:#1a0b2e;--consult-pink:#ed5581;--consult-pink-dark:#c92f5c;--consult-border:#f4b6c7;--accent:#c92f5c}
-body{background:var(--consult-bg)}
-img{max-width:100%}
-.consulting-wrapper{max-width:1200px;margin:0 auto;padding:50px 5%}
-.intro-section{display:flex;gap:40px;justify-content:space-between;align-items:center;background:#fff;padding:40px;border-radius:20px;margin-bottom:60px;box-shadow:0 10px 30px rgba(237,85,129,.08)}
-.intro-text{flex:1;font-size:1.15rem;line-height:1.8;display:flex;flex-direction:column;justify-content:center}
-.intro-text h1{font-size:1.8rem;line-height:1.4;margin-bottom:20px}
-.highlight-pink{color:var(--consult-pink-dark);font-weight:700}
-.intro-text ul{list-style:none;margin:20px 0}.intro-text ul li{margin-bottom:12px}
-.intro-text ul li::before{content:"⚠️ "}
-.intro-image-wrapper{flex:0 0 500px;border-radius:12px;overflow:hidden}
-.intro-image-wrapper img{width:100%;height:auto;display:block;border-radius:12px;box-shadow:0 10px 25px rgba(0,0,0,.15)}
-.video-section{max-width:900px;margin:0 auto 80px;text-align:center}
-.video-section h2{font-size:2rem;margin-bottom:15px}
-.video-section p{font-size:1.1rem;color:var(--text-grey);margin-bottom:30px}
-.video-container{width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden;box-shadow:0 15px 40px rgba(0,0,0,.2);background:#000}
-.video-container iframe{width:100%;height:100%;border:0;display:block}
-.feature-block{display:flex;gap:50px;align-items:center;justify-content:space-between;margin-bottom:80px}
-.feature-block.reverse{flex-direction:row-reverse}.feature-block.last{margin-bottom:20px}
-.feature-text{flex:1;font-size:1.1rem;line-height:1.8}
-.feature-text h3{font-size:1.6rem;margin-bottom:15px;color:var(--consult-pink-dark)}
-.feature-image{flex:0 0 450px}
-.feature-image img{width:100%;height:auto;display:block;object-fit:cover}
-.pricing-section{text-align:center;margin-bottom:80px;padding-top:20px}
-.pricing-section h2{font-size:1.8rem;margin-bottom:10px}
-.sub-title{color:var(--text-grey);margin-bottom:40px}
-.pricing-grid{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;align-items:stretch}
-.price-card{background:#fff;border:2px solid var(--consult-border);border-radius:16px;padding:30px 20px 20px;flex:1;min-width:200px;max-width:250px;position:relative;display:flex;flex-direction:column;justify-content:space-between}
-.price-card:hover{transform:translateY(-8px);border-color:var(--consult-pink);box-shadow:0 15px 30px rgba(237,85,129,.15)}
-.price-card.highlight{border-color:var(--consult-pink);border-width:3px}
-.price-card-content{flex-grow:1;display:flex;flex-direction:column}
-.price-card h3{font-size:1.2rem;margin-bottom:10px}
-.view-details{align-self:center;font-size:.85rem;color:var(--consult-pink-dark);margin-bottom:20px;background:var(--consult-bg);padding:5px 15px;border-radius:20px}
-.price-options{display:flex;justify-content:center;gap:10px;margin-bottom:25px;flex-wrap:wrap}
-.price-box{border:1px solid var(--consult-border);padding:10px;border-radius:8px;flex:1;min-width:80px;background:#fff;font:inherit;color:inherit}
-button.price-box{cursor:pointer;transition:border-color .2s,background-color .2s}
-button.price-box:hover{border-color:var(--consult-pink)}
-.price-box.selected{border:2px solid var(--consult-pink);background:var(--consult-bg);padding:9px}
-.price-box span{display:block;font-size:.75rem;color:var(--text-grey)}
-.price-box strong{display:block;font-size:1.1rem;color:var(--consult-pink-dark);margin-top:5px}
-.btn-choose{background:var(--consult-pink-dark);color:#fff;border:none;padding:12px;border-radius:8px;font:inherit;font-weight:700;width:100%;cursor:pointer;transition:background-color .2s;margin-top:auto}
-.btn-choose:hover{background:#a82450}
-.badge-star{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:var(--consult-dark);color:#fff;padding:5px 15px;border-radius:5px;font-size:.8rem}
-.cta-section{text-align:center;margin-bottom:60px;padding:0 20px}
-.cta-section h2{font-size:2rem;margin-bottom:10px}
-.cta-section>p{font-size:1.1rem;margin-bottom:30px}
-.cta-box{background:var(--consult-dark);color:#fff;max-width:800px;margin:0 auto;padding:50px 30px;border-radius:24px}
-.cta-box h3{font-size:1.2rem;font-weight:400;margin-bottom:25px;color:#e5e7eb}
-.btn-pink{background:var(--consult-pink-dark);color:#fff;padding:18px 0;border-radius:12px;font-weight:700;font-size:1.2rem;max-width:300px;width:100%;transition:background-color .3s,transform .3s,box-shadow .3s;display:inline-flex;justify-content:center;align-items:center;gap:10px}
-.btn-pink:hover{background:#a82450;transform:translateY(-3px);box-shadow:0 8px 20px rgba(237,85,129,.4)}
-.secure-text{font-size:.9rem;color:#c4c8cf;margin-top:25px}
-.modal-overlay{display:none;position:fixed;inset:0;z-index:9999;overflow:auto;background:rgba(0,0,0,.6);backdrop-filter:blur(4px);padding:20px;justify-content:center;align-items:flex-start}
-.modal-overlay.active{display:flex}
-.modal-content{background:#fff;padding:30px;border-radius:16px;max-width:420px;width:100%;margin:auto;text-align:center;position:relative;box-shadow:0 10px 40px rgba(0,0,0,.2);animation:fadeIn .3s ease-out}
-@keyframes fadeIn{from{opacity:0;transform:translateY(-20px)}to{opacity:1;transform:none}}
-.close-modal{position:absolute;top:10px;right:14px;width:44px;height:44px;background:none;border:none;color:var(--text-grey);font-size:30px;cursor:pointer}
-.close-modal:hover{color:var(--consult-pink-dark)}
-.modal-content h2{font-size:1.4rem;margin-bottom:15px}
-.modal-summary{background:var(--consult-bg);border-radius:10px;padding:12px;margin-bottom:15px}
-.modal-summary strong{color:var(--consult-pink-dark)}
-.qr-image{width:100%;max-width:250px;height:auto;border-radius:10px;margin:0 auto 20px;box-shadow:0 5px 15px rgba(0,0,0,.1)}
-.modal-instruction{font-size:.95rem;line-height:1.6;margin-bottom:25px;text-align:left;background:var(--light-grey);padding:15px;border-radius:10px;border-left:4px solid var(--consult-pink)}
-.modal-instruction strong{color:var(--consult-pink-dark)}
-.modal-actions{display:flex;flex-direction:column;gap:10px}
-.btn-contact-modal{display:flex;justify-content:center;align-items:center;gap:10px;background:var(--consult-pink-dark);color:#fff;padding:14px 20px;border-radius:8px;font-weight:700;transition:background-color .3s,transform .2s}
-.btn-contact-modal:hover{background:#a82450;transform:translateY(-2px)}
-@media (max-width:1024px){
-.intro-section{padding:30px;flex-direction:column}
-.feature-block,.feature-block.reverse{flex-direction:column;gap:30px}
-.intro-image-wrapper,.feature-image{flex:none;width:100%}}
-@media (max-width:600px){.intro-section{padding:22px}.intro-text h1{font-size:1.5rem}.price-card{max-width:100%;flex:1 1 100%}}
-</style>
-</head>
-<body>
-<div id="site-header" data-cta-text="Đặt lịch →" data-cta-href="#booking"></div><script src="/assets/site.js?v=20261206-social8"></script>
-
-<main class="consulting-wrapper">
-
-  <section class="intro-section">
-    <div class="intro-text reveal">
-      <h1>Tư vấn tình cảm &amp; mối quan hệ<br><span class="highlight-pink">Hiểu tình huống, cân nhắc cách ứng xử.</span></h1>
-      <p>Khi gặp mâu thuẫn, sự im lặng hoặc chia tay, đôi khi cảm xúc khiến chúng ta khó suy nghĩ rõ ràng. Bạn có thể từng trải qua những tình huống như:</p>
-      <ul>
-        <li>Nhắn tin nhiều lần vì muốn được giải thích.</li>
-        <li>Vội xin lỗi khi chưa hiểu nguyên nhân mâu thuẫn.</li>
-        <li>Muốn có thêm cơ hội để tiếp tục mối quan hệ.</li>
-        <li>Khó chấp nhận việc người kia cần khoảng cách.</li>
-      </ul>
-      <p>Nếu muốn có thêm một góc nhìn, bạn có thể trao đổi cùng mình để nhìn lại tình huống, nhu cầu của hai bên và các lựa chọn tiếp theo. Buổi tư vấn không nhằm đoán suy nghĩ của người khác hay bảo đảm một kết quả cụ thể.</p>
-    </div>
-    <div class="intro-image-wrapper reveal delay-1"><img src="/Thumbnail yeu nguoi or yeu dopamine.png" alt="Bạn đang yêu hay đang nghiện Dopamine?" fetchpriority="high" decoding="async"></div>
-  </section>
-
-  <section class="video-section">
-    <h2 class="reveal">Tìm hiểu cảm xúc trong tình yêu</h2>
-    <p class="reveal delay-1">Video chia sẻ góc nhìn về dopamine, cảm xúc và sự gắn bó trong các mối quan hệ.</p>
-    <div class="video-container reveal delay-2"><iframe src="https://www.youtube.com/embed/x0GdoyIVHPY?start=23" title="Video: Yêu người hay yêu Dopamine" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
-  </section>
-
-  <section class="feature-block">
-    <div class="feature-image reveal-left"><div class="asset-placeholder"><span class="asset-placeholder-mark" aria-hidden="true">01</span><p>HIỂU CẢM XÚC</p><small>Nhìn lại câu chuyện và nhu cầu của bản thân</small></div></div>
-    <div class="feature-text reveal delay-1">
-      <h3>Nhìn lại tình huống</h3>
-      <p>Mỗi mối quan hệ có hoàn cảnh riêng. Mình sẽ lắng nghe câu chuyện của bạn, cùng xem xét những gì đã xảy ra và phân biệt điều mình biết với điều mình đang suy đoán.</p>
-    </div>
-  </section>
-
-  <section class="feature-block reverse">
-    <div class="feature-image reveal"><img src="/2.png" alt="Bẫy Dopamine" loading="lazy" decoding="async"></div>
-    <div class="feature-text reveal-left delay-1">
-      <h3>Cảm xúc và thói quen</h3>
-      <p>Nhớ một người hay muốn nhắn tin sau chia tay là những cảm xúc có thể xảy ra. Mình muốn cùng bạn tìm những cách ứng xử phù hợp với nhu cầu, ranh giới và sinh hoạt của bản thân.</p>
-    </div>
-  </section>
-
-  <section class="pricing-section" id="booking">
-    <h2 class="reveal">Các gói trao đổi 1-1</h2>
-    <p class="sub-title reveal delay-1">Chọn gói tư vấn 1-1 phù hợp với tình trạng của bạn hiện tại</p>
-    <div class="pricing-grid">
-
-      <div class="price-card reveal delay-1" data-name="Tư vấn chiến lược">
-        <div class="price-card-content">
-          <div class="badge-star" aria-hidden="true">★</div>
-          <h3>Tư vấn chiến lược</h3>
-          <span class="view-details">Nhìn lại tình huống và lựa chọn</span>
-          <div class="price-options" role="group" aria-label="Chọn thời lượng">
-            <button type="button" class="price-box selected" aria-pressed="true" data-label="30 phút" data-price="500.000đ"><span>30 PHÚT</span><strong>500.000đ</strong></button>
-            <button type="button" class="price-box" aria-pressed="false" data-label="60 phút" data-price="1.000.000đ"><span>60 PHÚT</span><strong>1.000.000đ</strong></button>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Tư vấn tình cảm và mối quan hệ | Ôeng</title>
+    <meta
+      name="description"
+      content="Cùng Ôeng nhìn lại câu chuyện của bạn, cân nhắc cách giao tiếp và ranh giới trong mối quan hệ. Xem nội dung, thời lượng và chi phí từng buổi."
+    />
+    <link rel="canonical" href="https://bapngotruong.github.io/tu-van/" />
+    <meta property="og:locale" content="vi_VN" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Tư vấn tình cảm và mối quan hệ | Ôeng" />
+    <meta
+      property="og:description"
+      content="Cùng Ôeng nhìn lại câu chuyện của bạn, cân nhắc cách giao tiếp và ranh giới trong mối quan hệ. Xem nội dung, thời lượng và chi phí từng buổi."
+    />
+    <meta property="og:url" content="https://bapngotruong.github.io/tu-van/" />
+    <meta property="og:image" content="https://bapngotruong.github.io/assets/img/relationships.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0a0a0a" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/favicon/apple-touch-icon.png" />
+    <link
+      rel="preload"
+      href="/assets/fonts/inter-tight-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/assets/style.css?v=20261216" />
+    <link rel="stylesheet" href="/assets/media.css?v=20261216" />
+    <link rel="stylesheet" href="/assets/shop.css?v=20261216" />
+  </head>
+  <body data-analytics>
+    <div id="site-header"><a href="/">Ngô Văn Trường</a><a href="#contact">Liên hệ</a></div>
+    <main id="main">
+      <section class="talk-hero">
+        <div class="wrap section">
+          <div>
+            <p class="eyebrow">Ôeng · Trao đổi 1–1</p>
+            <h1>Tư vấn tình cảm và mối quan hệ<span>.</span></h1>
+            <p class="description">
+              Sau một lần cãi nhau, bạn muốn nhắn thêm một tin, còn người kia lại cần khoảng cách. Mình sẽ
+              lắng nghe và cùng bạn cân nhắc nên nói gì, khi nào nên chờ.
+            </p>
+            <div class="shop-actions">
+              <a href="#booking" class="btn white"
+                >Xem các gói
+                <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow-down"></use></svg></a
+              ><a
+                class="inline-link"
+                href="https://www.facebook.com/truong.bapngo.2k6"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Nhắn Ôeng
+                <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow-up-right"></use></svg
+              ></a>
+            </div>
+          </div>
+          <div>
+            <a
+              class="watch"
+              data-video="x0GdoyIVHPY"
+              href="https://www.youtube.com/watch?v=x0GdoyIVHPY"
+              aria-label="Xem video về cảm xúc trong tình yêu"
+              ><img
+                src="/assets/img/relationships.webp"
+                alt=""
+                width="1080"
+                height="608"
+                fetchpriority="high"
+                decoding="async" /><span class="play"
+                ><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#play"></use></svg></span
+            ></a>
+            <a
+              class="inline-link"
+              href="https://www.youtube.com/watch?v=x0GdoyIVHPY&t=23s"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Xem video trên YouTube
+              <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow-up-right"></use></svg
+            ></a>
           </div>
         </div>
-        <button type="button" class="btn-choose">CHỌN GÓI NÀY</button>
-      </div>
-
-      <div class="price-card highlight reveal delay-2" data-name="Tư vấn khẩn cấp">
-        <div class="price-card-content">
-          <h3>Tư vấn ưu tiên</h3>
-          <span class="view-details">Ưu tiên trao đổi sớm về tình huống tình cảm</span>
-          <div class="price-options" role="group" aria-label="Chọn thời lượng">
-            <button type="button" class="price-box selected" aria-pressed="true" data-label="30 phút" data-price="1.000.000đ"><span>30 PHÚT</span><strong>1.000.000đ</strong></button>
-            <button type="button" class="price-box" aria-pressed="false" data-label="60 phút" data-price="2.000.000đ"><span>60 PHÚT</span><strong>2.000.000đ</strong></button>
+      </section>
+      <section class="wrap section talk-info">
+        <h2>Một buổi trao đổi diễn ra thế nào?</h2>
+        <div>
+          <p>
+            Bạn kể lại những gì đã xảy ra ở mức mình thấy thoải mái. Hai bên cùng phân biệt những điều đã biết
+            với những gì còn đang suy đoán, rồi nhìn lại cảm xúc và nhu cầu của mỗi người.
+          </p>
+          <p>
+            Mình có thể cùng bạn tìm cách mở lời, đặt ranh giới hoặc dành thêm thời gian trước khi quyết định.
+            Mình không thể đoán suy nghĩ của người kia hay hứa trước kết quả của một mối quan hệ.
+          </p>
+        </div>
+      </section>
+      <section class="wrap section booking" id="booking">
+        <h2>Các gói trao đổi 1–1</h2>
+        <p class="description">
+          Bạn có thể
+          <a
+            class="inline-link"
+            href="https://www.facebook.com/truong.bapngo.2k6"
+            target="_blank"
+            rel="noopener noreferrer"
+            >hỏi lịch trước
+            <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow-up-right"></use></svg
+          ></a>
+          rồi chọn thời lượng phù hợp. Buổi trao đổi không thay thế chẩn đoán hoặc điều trị tâm lý, y tế.
+        </p>
+        <div class="plans">
+          <article class="plan">
+            <h3>Tư vấn chiến lược</h3>
+            <p>Nhìn lại tình huống và các lựa chọn của bạn.</p>
+            <fieldset class="purchase-options">
+              <legend>Thời lượng và chi phí</legend>
+              <label class="option"
+                ><input type="radio" name="strategy" checked /><span>30 phút</span
+                ><strong>500.000 ₫</strong></label
+              ><label class="option"
+                ><input type="radio" name="strategy" /><span>60 phút</span><strong>1.000.000 ₫</strong></label
+              >
+            </fieldset>
+            <button class="btn" type="button" data-checkout aria-haspopup="dialog">
+              Chọn gói này
+              <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow-up-right"></use></svg>
+            </button>
+          </article>
+          <article class="plan">
+            <h3>Tư vấn ưu tiên</h3>
+            <p>Ưu tiên sắp xếp buổi trao đổi sớm theo lịch trống.</p>
+            <fieldset class="purchase-options">
+              <legend>Thời lượng và chi phí</legend>
+              <label class="option"
+                ><input type="radio" name="priority" checked /><span>30 phút</span
+                ><strong>1.000.000 ₫</strong></label
+              ><label class="option"
+                ><input type="radio" name="priority" /><span>60 phút</span><strong>2.000.000 ₫</strong></label
+              >
+            </fieldset>
+            <button class="btn" type="button" data-checkout aria-haspopup="dialog">
+              Chọn gói này
+              <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow-up-right"></use></svg>
+            </button>
+          </article>
+          <article class="plan">
+            <h3>Gói 3 buổi tư vấn chuyên sâu</h3>
+            <p>Trao đổi về câu chuyện của bạn qua ba buổi.</p>
+            <fieldset class="purchase-options">
+              <legend>Thời lượng và chi phí</legend>
+              <label class="option"
+                ><input type="radio" name="series" checked /><span>Tổng 180 phút</span
+                ><strong>2.000.000 ₫</strong></label
+              >
+            </fieldset>
+            <button class="btn" type="button" data-checkout aria-haspopup="dialog">
+              Chọn gói này
+              <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow-up-right"></use></svg>
+            </button>
+          </article>
+          <article class="plan">
+            <h3>Gói đồng hành 2 tháng</h3>
+            <p>Theo dõi và trao đổi định kỳ trong hai tháng.</p>
+            <fieldset class="purchase-options">
+              <legend>Thời lượng và chi phí</legend>
+              <label class="option"
+                ><input type="radio" name="ongoing" checked /><span>Trọn gói</span
+                ><strong>5.000.000 ₫</strong></label
+              >
+            </fieldset>
+            <button class="btn" type="button" data-checkout aria-haspopup="dialog">
+              Chọn gói này
+              <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow-up-right"></use></svg>
+            </button>
+          </article>
+        </div>
+      </section>
+      <dialog class="checkout" aria-labelledby="payment-title">
+        <div class="checkout-head">
+          <h2 id="payment-title">Thông tin thanh toán</h2>
+          <form method="dialog">
+            <button class="round" aria-label="Đóng thanh toán" autofocus>
+              <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#x"></use></svg>
+            </button>
+          </form>
+        </div>
+        <div class="checkout-main">
+          <div class="receipt">
+            <img
+              alt="Mã QR chuyển khoản"
+              width="720"
+              height="960"
+              loading="lazy"
+              src="/QR%20Chuyen%20Tien.jpg"
+            /><a class="inline-link" download href="/QR%20Chuyen%20Tien.jpg"
+              ><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#download"></use></svg>Lưu mã
+              QR</a
+            >
+          </div>
+          <div>
+            <strong id="selection"></strong>
+            <p class="total" id="total"></p>
+            <p>Kiểm tra người nhận và số tiền trong ứng dụng ngân hàng trước khi xác nhận chuyển khoản.</p>
+            <p id="transfer-note"></p>
+            <p id="confirm-note"></p>
+            <div class="checkout-links">
+              <a
+                class="btn"
+                href="https://www.facebook.com/truong.bapngo.2k6"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Facebook
+                <svg class="icon" aria-hidden="true">
+                  <use href="/assets/icons.svg#arrow-up-right"></use></svg></a
+              ><a
+                class="btn outline"
+                href="https://zalo.me/0337439799"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Zalo
+                <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow-up-right"></use></svg
+              ></a>
+            </div>
           </div>
         </div>
-        <button type="button" class="btn-choose">CHỌN GÓI NÀY</button>
-      </div>
-
-      <div class="price-card reveal delay-3" data-name="Gói 3 buổi tư vấn chuyên sâu">
-        <div class="price-card-content">
-          <h3>Gói 3 buổi tư vấn<br>chuyên sâu</h3>
-          <span class="view-details">Trao đổi qua 3 buổi</span>
-          <div class="price-options"><div class="price-box selected" data-label="3 buổi, 180 phút" data-price="2.000.000đ"><span>3 BUỔI 180 PHÚT</span><strong>2.000.000đ</strong></div></div>
-        </div>
-        <button type="button" class="btn-choose">CHỌN GÓI NÀY</button>
-      </div>
-
-      <div class="price-card reveal delay-1" data-name="Gói đồng hành 2 tháng">
-        <div class="price-card-content">
-          <div class="badge-star" aria-hidden="true">★</div>
-          <h3>Gói đồng hành<br>2 Tháng</h3>
-          <span class="view-details">Theo dõi và trao đổi định kỳ</span>
-          <div class="price-options"><div class="price-box selected" data-label="2 tháng" data-price="5.000.000đ"><span>TRỌN GÓI</span><strong>5.000.000đ</strong></div></div>
-        </div>
-        <button type="button" class="btn-choose">CHỌN GÓI NÀY</button>
-      </div>
-
+      </dialog>
+    </main>
+    <div
+      id="site-footer"
+      data-note="Dịch vụ chia sẻ góc nhìn về hành vi và các mối quan hệ, không thay thế chẩn đoán hay điều trị tâm lý, y tế. Nếu bạn đang gặp khủng hoảng nghiêm trọng về sức khỏe tinh thần, hãy liên hệ chuyên gia y tế hoặc người thân tin cậy ngay."
+    >
+      <a href="mailto:truonglofi006@gmail.com" id="contact">truonglofi006@gmail.com</a>
     </div>
-  </section>
-
-  <section class="feature-block">
-    <div class="feature-image reveal-left"><div class="asset-placeholder"><span class="asset-placeholder-mark" aria-hidden="true">03</span><p>ĐỒNG HÀNH</p><small>Lắng nghe · Nhìn nhận · Lựa chọn</small></div></div>
-    <div class="feature-text reveal delay-1">
-      <h3>Cùng cân nhắc bước tiếp theo</h3>
-      <p>Mình sẽ lắng nghe và cùng bạn cân nhắc các cách giao tiếp, đặt ranh giới hoặc dành thêm thời gian trước khi quyết định. Việc có tiếp tục mối quan hệ hay không vẫn là lựa chọn của bạn.</p>
-    </div>
-  </section>
-
-  <section class="feature-block reverse last">
-    <div class="feature-image reveal"><div class="asset-placeholder"><span class="asset-placeholder-mark" aria-hidden="true">04</span><p>PHÁT TRIỂN BẢN THÂN</p><small>Tự chủ và xây dựng mối quan hệ lành mạnh</small></div></div>
-    <div class="feature-text reveal-left delay-1">
-      <h3>Chăm sóc bản thân</h3>
-      <p>Ngoài câu chuyện tình cảm, mình muốn bạn có thêm thời gian nhìn lại nhu cầu của bản thân và xây dựng những thói quen phù hợp. Giá trị của bạn không phụ thuộc vào việc người kia có quay lại hay không.</p>
-    </div>
-  </section>
-
-  <section class="cta-section">
-    <h2 class="reveal">Bạn muốn trao đổi thêm?</h2>
-    <p class="reveal delay-1">Bạn có thể nhắn trước để hỏi về nội dung buổi trao đổi, thời gian và mức phí. Bạn không cần quyết định đặt lịch ngay.</p>
-    <div class="cta-box reveal delay-2">
-      <h3>Trao đổi trước khi đặt lịch</h3>
-      <a class="btn-pink" href="https://web.facebook.com/truong.bapngo.2k6" target="_blank" rel="noopener noreferrer">Đặt Lịch Tư Vấn Cùng Ôeng 💬</a>
-      <div class="secure-text">🔒 Tôn trọng sự riêng tư khi trao đổi</div>
-    </div>
-  </section>
-
-</main>
-
-<div id="qrModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-  <div class="modal-content">
-    <button type="button" class="close-modal" aria-label="Đóng">&times;</button>
-    <h2 id="modalTitle">Thanh toán để giữ lịch</h2>
-    <p class="modal-summary">Gói: <strong id="mPlan"></strong><br>Số tiền: <strong id="mPrice"></strong></p>
-    <img src="/QR Chuyen Tien.jpg" alt="Mã QR thanh toán" class="qr-image" width="250" height="250">
-    <div class="modal-instruction">
-      <p>1. Quét mã QR để thanh toán đúng số tiền ở trên.</p>
-      <p>2. <strong>Chụp lại màn hình giao dịch (bill)</strong> thành công.</p>
-      <p>3. Bấm nút bên dưới để gửi biên lai cho Ôeng để xác nhận lịch.</p>
-    </div>
-    <div class="modal-actions">
-      <a href="https://web.facebook.com/truong.bapngo.2k6" target="_blank" rel="noopener noreferrer" class="btn-contact-modal">Gửi bill qua Facebook 💬</a>
-      <a href="https://zalo.me/0337439799" target="_blank" rel="noopener noreferrer" class="btn-contact-modal">Gửi bill qua Zalo 💬</a>
-    </div>
-  </div>
-</div>
-
-<div id="site-footer" data-note="Dịch vụ chia sẻ góc nhìn về hành vi và các mối quan hệ, không thay thế chẩn đoán hay điều trị tâm lý, y tế. Nếu bạn đang gặp khủng hoảng nghiêm trọng về sức khỏe tinh thần, hãy liên hệ chuyên gia y tế hoặc người thân tin cậy ngay."></div>
-
-<script>
-// --- SCRIPT QUAN SÁT KÉO TRANG (INTERSECTION OBSERVER) ---
-document.addEventListener("DOMContentLoaded", function() {
-    if(!('IntersectionObserver' in window)){document.querySelectorAll('.reveal,.reveal-left').forEach(el=>el.classList.add('active'));return;}
-    const observerOptions = {
-        root: null,
-        rootMargin: '0px',
-        threshold: 0.1
-    };
-
-    const observer = new IntersectionObserver((entries, observer) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('active');
-                observer.unobserve(entry.target); 
-            }
-        });
-    }, observerOptions);
-
-    document.querySelectorAll('.reveal, .reveal-left').forEach((el) => {
-        observer.observe(el);
-    });
-});
-// ---------------------------------------------------------
-
-// Chọn thời lượng trong từng gói
-document.querySelectorAll('.price-card').forEach(card=>{
-  const boxes=card.querySelectorAll('button.price-box');
-  boxes.forEach(box=>box.addEventListener('click',()=>{
-    boxes.forEach(b=>{b.classList.remove('selected');b.setAttribute('aria-pressed','false');});
-    box.classList.add('selected');box.setAttribute('aria-pressed','true');
-  }));
-});
-// Modal thanh toán
-const modal=document.getElementById('qrModal'),closeBtn=modal.querySelector('.close-modal');
-let lastTrigger=null;
-function openModal(card,trigger){
-  const sel=card.querySelector('.price-box.selected');
-  document.getElementById('mPlan').textContent=card.dataset.name+' ('+sel.dataset.label+')';
-  document.getElementById('mPrice').textContent=sel.dataset.price;
-  lastTrigger=trigger;modal.classList.add('active');document.body.style.overflow='hidden';closeBtn.focus();
-}
-function closeModal(){modal.classList.remove('active');document.body.style.overflow='';if(lastTrigger)lastTrigger.focus();}
-document.querySelectorAll('.btn-choose').forEach(btn=>btn.addEventListener('click',()=>openModal(btn.closest('.price-card'),btn)));
-closeBtn.addEventListener('click',closeModal);
-modal.addEventListener('click',e=>{if(e.target===modal)closeModal();});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('active'))closeModal();});
-</script>
-</body>
+    <script src="/assets/site.js?v=20261216"></script>
+    <script src="/assets/media.js?v=20261216"></script>
+    <script src="/assets/shop.js?v=20261216"></script>
+  </body>
 </html>

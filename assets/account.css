@@ -1,0 +1,350 @@
+.account {
+  padding-block: clamp(3rem, 5vw, 6rem);
+  line-height: 1.55;
+  min-height: calc(100svh - var(--header-h));
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(0, 1fr);
+  overflow-wrap: anywhere;
+}
+.account h1 {
+  margin-block: 14px 12px;
+  color: var(--ink);
+  font-size: clamp(2.75rem, 4.5vw, 4.5rem);
+  font-weight: 700;
+  letter-spacing: -0.024em;
+  line-height: 1.1;
+  outline: 0;
+}
+.account h1::after {
+  content: '';
+  display: inline-block;
+  width: 0.15em;
+  height: 0.15em;
+  background: var(--red);
+  border-radius: 50%;
+  margin-left: 0.035em;
+}
+.account-copy {
+  color: var(--muted);
+  font-size: 0.98rem;
+  text-wrap: pretty;
+}
+.account button:disabled {
+  cursor: wait;
+}
+
+/* Đăng nhập */
+#authView {
+  width: min(100%, 1120px);
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: clamp(36px, 7vw, 112px);
+}
+.account-art {
+  background-color: #101010;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  position: relative;
+  border-radius: 18px;
+  display: grid;
+  place-items: center;
+  isolation: isolate;
+}
+.account-print {
+  position: absolute;
+  width: 74%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  top: 15%;
+  background: var(--red);
+  display: grid;
+  place-items: center;
+}
+.account-print::before,
+.account-print::after {
+  content: '';
+  position: absolute;
+  inset: -7%;
+  border-radius: 50%;
+  border: 1px solid #fff3;
+  z-index: -1;
+}
+.account-print::after {
+  inset: -14%;
+  border-color: #ffffff1a;
+}
+.account-print img {
+  width: 61%;
+  height: auto;
+  filter: brightness(0);
+}
+.account-mark {
+  position: absolute;
+  bottom: 6%;
+  width: 35%;
+  height: auto;
+}
+.account-signin {
+  width: min(100%, 430px);
+  margin-inline: auto;
+}
+#authForm {
+  margin-top: 28px;
+}
+#authFields {
+  min-width: 0;
+  border: 0;
+  display: grid;
+  gap: 18px;
+}
+.account-field label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.account-field label span {
+  color: var(--muted);
+  font-weight: 400;
+}
+.account-field input {
+  background: #fff;
+  padding: 0 16px;
+  border: 1px solid #b9b9b8;
+  width: 100%;
+  height: 50px;
+  color: inherit;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+.account-field input:focus {
+  border-color: var(--ink);
+  outline: 1px solid var(--ink);
+  outline-offset: 0;
+}
+.account-field input[aria-invalid] {
+  border-color: #bd180f;
+}
+.account-field input::placeholder {
+  color: #737373;
+}
+.account-password {
+  position: relative;
+}
+#fPass {
+  padding-right: 52px;
+}
+#fPass::-ms-reveal {
+  display: none;
+}
+#togglePassword {
+  position: absolute;
+  top: 3px;
+  right: 4px;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+  border: none;
+  background: none;
+  border-radius: 50%;
+}
+#togglePassword:hover {
+  color: var(--ink);
+}
+#togglePassword[aria-pressed='false'] .account-slash {
+  display: none;
+}
+#authForm .btn {
+  width: 100%;
+  justify-content: center;
+}
+#btnSubmit {
+  margin-top: 6px;
+}
+.account-or {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 18px;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+.account-or::before,
+.account-or::after {
+  content: '';
+  height: 1px;
+  flex: 1;
+  background-color: var(--line);
+}
+.account-switch {
+  text-align: center;
+  font-size: 0.925rem;
+  margin-top: 15px;
+  color: var(--muted);
+}
+.account-demo {
+  margin-top: 20px;
+  font-size: 0.875rem;
+}
+.account-switch button,
+.account-demo button,
+.account-retry,
+.account-history a {
+  background: none;
+  color: var(--ink);
+  border: none;
+  font-weight: 650;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+.account-switch button,
+.account-demo button,
+.account-retry {
+  padding-block: 10px;
+}
+.account-notice:not(:empty) {
+  margin-top: 16px;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+.account-notice.is-error:not(:empty) {
+  color: #aa2119;
+}
+.account-notice.is-success:not(:empty) {
+  color: #00673f;
+}
+
+/* Tài khoản */
+.account-head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: space-between;
+  align-items: center;
+}
+.account-overview {
+  margin-top: clamp(2rem, 5vw, 4rem);
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(290px, 1fr);
+  gap: clamp(30px, 5vw, 85px);
+  align-items: start;
+}
+.account h2 {
+  font-size: clamp(1.6rem, 2.5vw, 2.1rem);
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  margin-bottom: 18px;
+  font-weight: 650;
+}
+.account-history section {
+  border-top: 1px solid var(--ink);
+  padding-top: 24px;
+}
+.account-history section + section {
+  margin-top: 44px;
+}
+.account-history p {
+  color: var(--muted);
+}
+.account-record {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding-block: 16px;
+  border-top: 1px solid var(--line);
+  font-size: 0.95rem;
+}
+.account-record small {
+  color: var(--muted);
+  font-size: 0.85rem;
+  display: block;
+  margin-top: 4px;
+}
+.account-record-end {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 5px;
+  flex: none;
+}
+.account-tag {
+  background: #eaeae8;
+  border-radius: 100px;
+  white-space: nowrap;
+  font-size: 0.78rem;
+  color: #454545;
+  padding: 4px 10px;
+  font-weight: 550;
+}
+.account-tag[data-status='pending'] {
+  color: #835309;
+  background: #fceed4;
+}
+.account-tag:is([data-status='paid'], [data-status='confirmed'], [data-status='done']) {
+  color: #136041;
+  background: #e2f3eb;
+}
+.account-font {
+  padding: clamp(24px, 3vw, 48px);
+  color: #fff;
+  background-color: #101010;
+  border-radius: 18px;
+}
+.account-font > span {
+  color: var(--red);
+  font-size: clamp(5rem, 8vw, 8rem);
+  font-weight: 660;
+  letter-spacing: -0.09em;
+  display: block;
+  margin-bottom: 28px;
+  line-height: 1;
+}
+.account-font h2 {
+  color: #fff;
+  margin-bottom: 10px;
+}
+.account-font p,
+.account-font .account-notice:not(:empty) {
+  color: #cecece;
+}
+.account-font .btn {
+  margin-top: 24px;
+  background: #fff;
+  color: #101010;
+  border: 0;
+}
+.account-font .btn:hover {
+  background: #ddd;
+}
+
+@media (max-width: 800px) {
+  #authView,
+  .account-overview {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .account-art {
+    display: none;
+  }
+  .account {
+    min-height: auto;
+  }
+}
+@media (max-width: 510px) {
+  .account-record {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .account-record-end {
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+}

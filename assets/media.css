@@ -1,0 +1,144 @@
+.record {
+  width: 56%;
+  position: relative;
+  aspect-ratio: 1;
+  transform: translateX(-18%) rotate(-7deg);
+  isolation: isolate;
+}
+.record img,
+.record span {
+  width: 100%;
+  height: 100%;
+  box-shadow:
+    0 15px 25px -6px #2519476b,
+    0 1px 2px #0002;
+}
+.record span {
+  position: absolute;
+  z-index: -1;
+  inset: 1% auto 0 43%;
+  width: 98%;
+  height: 98%;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle, #eee 1.5%, #c7bde2 1.6% 23%, transparent 23.2%),
+    repeating-radial-gradient(circle, transparent 0 1px, #0a0a0a77 1.5px 2.3px),
+    repeating-conic-gradient(
+      from 45deg,
+      #111 0%,
+      #37363c 5%,
+      #121213 8%,
+      #080808 14%,
+      #49474e 30%,
+      #131313 35%,
+      #080808 48%,
+      #111 50%
+    );
+}
+.play {
+  display: inline-grid;
+  place-items: center;
+  border-radius: 50%;
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  border: 1px solid #ffffff80;
+  transition:
+    background 0.2s,
+    border-color 0.2s;
+}
+.play .icon {
+  width: 17px;
+  height: 17px;
+  fill: currentColor;
+  transform: translateX(1px);
+}
+a:hover .play {
+  border-color: white;
+  background: #fff2;
+}
+.player {
+  background: #141414;
+  color: white;
+  width: 960px;
+  max-width: 94vw;
+  border: 1px solid #ffffff21;
+}
+.player-head,
+.player-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 22px;
+}
+.player-head h2 {
+  font-size: clamp(1.12rem, 2.2vw, 1.5rem);
+  font-weight: 580;
+  letter-spacing: -0.02em;
+}
+.player-head .round {
+  width: 40px;
+  height: 40px;
+}
+.player iframe,
+.watch {
+  width: 100%;
+  aspect-ratio: 16/9;
+  display: grid;
+  place-items: center;
+  background: #060606;
+}
+.player iframe {
+  max-height: 62dvh;
+}
+.player-foot {
+  font-size: 0.87rem;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding-block: 10px;
+}
+.player-foot a {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 42px;
+}
+.player-foot a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.watch {
+  position: relative;
+  isolation: isolate;
+  border-radius: 15px;
+  overflow: hidden;
+}
+.watch > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+  transition: transform 0.45s;
+}
+.watch:hover > img {
+  transform: scale(1.025);
+}
+.watch .play {
+  width: 68px;
+  height: 68px;
+  background: white;
+  color: #111;
+  border-color: white;
+  box-shadow: 0 4px 26px #0003;
+}
+.watch:hover .play {
+  background: #eee;
+}
+.watch .play .icon {
+  width: 26px;
+  height: 26px;
+}
