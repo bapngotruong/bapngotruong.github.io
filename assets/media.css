@@ -92,6 +92,21 @@ a:hover .play {
 .player iframe {
   max-height: 62dvh;
 }
+.player-short {
+  width: clamp(320px, calc((90dvh - 132px) * 9 / 16), 480px);
+}
+.player-short .player-head {
+  padding: 10px 14px;
+  gap: 10px;
+}
+.player-short .player-head h2 {
+  font-size: 1rem;
+  line-height: 1.25;
+}
+.player-short iframe {
+  aspect-ratio: 9 / 16;
+  max-height: max(200px, 90dvh - 132px);
+}
 .player-foot {
   font-size: 0.87rem;
   justify-content: flex-end;

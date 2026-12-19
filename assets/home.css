@@ -221,6 +221,9 @@
 .album {
   background: linear-gradient(128deg, #aba7e4, #e8e5fb 60%, #f6dbe7);
 }
+.brickhaven > img {
+  object-position: 65% center;
+}
 .kit > img {
   object-position: 50% 47%;
 }

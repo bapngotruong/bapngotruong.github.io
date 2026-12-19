@@ -22,6 +22,7 @@
     ['ironman', 'Ba môn phối hợp'],
     ['psychology', 'Tâm lý & tình cảm'],
     ['music', 'Sáng tác nhạc'],
+    ['animation', 'Phim hoạt hình 3D'],
   ].map(([id, title]) => ['/#journey-' + id, title]);
   function dropdown(id, label, entries) {
     return `<div class="nav-group">
